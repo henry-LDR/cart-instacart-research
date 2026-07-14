@@ -1,0 +1,94 @@
+{
+  "workstream": "WS1_lever_A_large_basket_and_discorrelation",
+  "as_of": "2026-07-12",
+  "C1_large_basket_leadership": {
+    "claim": ">70% share of digital-first baskets >$75; large baskets ~75% of online grocery",
+    "status": "to be sourced from CART IR (disclosed point stat, not a regression); see provenance",
+    "tier": "disclosed if sourced else unavailable"
+  },
+  "C2_C3_aov_company_wide_proxy": {
+    "levels": {
+      "CART": {
+        "median_aov_usd": 113.0,
+        "latest": 113.0,
+        "n": 11
+      },
+      "DASH": {
+        "median_aov_usd": 31.07,
+        "latest": 33.87,
+        "n": 14
+      }
+    },
+    "gap_trend": {
+      "CART_minus_DASH": {
+        "median_gap_usd": 80.94,
+        "trend_usd_per_q": -0.63,
+        "n": 11
+      }
+    },
+    "caveat": "company-wide AOV (GMV/orders), NOT grocery-specific; grocery AOV for DASH/UBER is {unavailable}"
+  },
+  "C5_gtv_resilience": {
+    "gtv_yoy_by_q": {
+      "2024Q3": 0.108,
+      "2024Q4": 0.0956,
+      "2025Q1": 0.0965,
+      "2025Q2": 0.1082,
+      "2025Q3": 0.1044,
+      "2025Q4": 0.1396,
+      "2026Q1": 0.1278
+    },
+    "latest": 0.1278,
+    "trajectory": "accelerating",
+    "yoy_trend_per_q": 0.0056
+  },
+  "C6_discorrelation": {
+    "note": "residual correlation after removing PCA common online-grocery factor",
+    "raw_growth_corr": {
+      "CART": {
+        "CART": 1.0,
+        "DASH": 0.942,
+        "UBER": 0.764
+      },
+      "DASH": {
+        "CART": 0.942,
+        "DASH": 1.0,
+        "UBER": 0.886
+      },
+      "UBER": {
+        "CART": 0.764,
+        "DASH": 0.886,
+        "UBER": 1.0
+      }
+    },
+    "overlap_quarters": 7,
+    "pc1_var_explained": 0.91,
+    "loadings": {
+      "CART": 0.573,
+      "DASH": 0.599,
+      "UBER": 0.56
+    },
+    "residual_corr": {
+      "CART~DASH": 0.115,
+      "CART~UBER": -0.913,
+      "DASH~UBER": -0.511
+    }
+  },
+  "C6b_event_study_nonexclusivity": {
+    "Kroger_joins_DoorDash_2025Q4": {
+      "event": "8103",
+      "pre_mean": 0.10306535095558196,
+      "post_mean": 0.13372056116375808,
+      "step": 0.030655210208176117,
+      "n_pre": 3,
+      "n_post": 2,
+      "note": "descriptive pre/post; no control group unless residualized first"
+    },
+    "ALDI_multi-platform_2024Q1": {
+      "note": "2024Q1 not in CART GTV-growth window (data through ~2026Q1); underpowered"
+    }
+  },
+  "C4_1p_not_cross_platform": {
+    "status": "structural/qualitative \u2014 Amazon/Walmart delivery is proprietary (own apps, own inventory), not a cross-retailer aggregator, so it does not list on CART; verify from product descriptions (not a regression)."
+  }
+}

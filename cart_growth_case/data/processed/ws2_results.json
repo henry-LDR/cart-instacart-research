@@ -1,0 +1,119 @@
+{
+  "workstream": "WS2_cart_ad_decoupling",
+  "as_of": "2026-07-12",
+  "identity": "ad_revenue = ad_take_rate x GTV; decoupling = take-rate (monetization) expansion",
+  "ad_take_rate_by_q": {
+    "2023Q3": 0.0296,
+    "2023Q4": 0.0308,
+    "2024Q1": 0.0261,
+    "2024Q2": 0.0278,
+    "2024Q3": 0.0296,
+    "2024Q4": 0.0309,
+    "2025Q1": 0.0271,
+    "2025Q2": 0.0281,
+    "2025Q3": 0.0293,
+    "2025Q4": 0.0298,
+    "2026Q1": 0.0278
+  },
+  "C7_decomposition": {
+    "by_quarter": {
+      "2024Q3": {
+        "ad_growth": 0.1027,
+        "gtv_contribution": 0.1025,
+        "take_rate_contribution": 0.0001,
+        "take_share_of_ad_growth": 0.001
+      },
+      "2024Q4": {
+        "ad_growth": 0.0942,
+        "gtv_contribution": 0.0913,
+        "take_rate_contribution": 0.0029,
+        "take_share_of_ad_growth": 0.031
+      },
+      "2025Q1": {
+        "ad_growth": 0.1295,
+        "gtv_contribution": 0.0921,
+        "take_rate_contribution": 0.0373,
+        "take_share_of_ad_growth": 0.288
+      },
+      "2025Q2": {
+        "ad_growth": 0.1119,
+        "gtv_contribution": 0.1028,
+        "take_rate_contribution": 0.0091,
+        "take_share_of_ad_growth": 0.082
+      },
+      "2025Q3": {
+        "ad_growth": 0.0894,
+        "gtv_contribution": 0.0993,
+        "take_rate_contribution": -0.0099,
+        "take_share_of_ad_growth": -0.111
+      },
+      "2025Q4": {
+        "ad_growth": 0.0963,
+        "gtv_contribution": 0.1307,
+        "take_rate_contribution": -0.0344,
+        "take_share_of_ad_growth": -0.357
+      },
+      "2026Q1": {
+        "ad_growth": 0.1466,
+        "gtv_contribution": 0.1203,
+        "take_rate_contribution": 0.0263,
+        "take_share_of_ad_growth": 0.179
+      }
+    },
+    "median_take_share_of_ad_growth": 0.031,
+    "note": "take_rate_contribution>0 = monetization expanding (the decoupled component)"
+  },
+  "C7_regression_smalln": {
+    "n": 7,
+    "df_resid": 2,
+    "r2": 0.7214118297845522,
+    "r2_adj": 0.16423548935365662,
+    "coefs": {
+      "gtv_g": {
+        "beta": 0.12563191263298884,
+        "se": 0.1701788618749269,
+        "p": 0.46037194134123094,
+        "ci": [
+          -0.2079125275718844,
+          0.45917635283786207
+        ]
+      },
+      "advertiser_count_g": {
+        "beta": -0.2579226477032406,
+        "se": 0.11158194499348809,
+        "p": 0.020804767692315738,
+        "ci": [
+          -0.47661924121540666,
+          -0.03922605419107453
+        ]
+      },
+      "take_rate_change": {
+        "beta": -0.9105884562409507,
+        "se": 0.26530931402728014,
+        "p": 0.0005987572165432078,
+        "ci": [
+          -1.4305851564974472,
+          -0.3905917559844543
+        ]
+      },
+      "macro_sentiment": {
+        "beta": -0.12493980828293105,
+        "se": 0.17475836615414414,
+        "p": 0.47465297180185473,
+        "ci": [
+          -0.4674599119421171,
+          0.217580295376255
+        ]
+      }
+    },
+    "note": "standardized coefs; HAC/Newey-West SE maxlags=1",
+    "WARNING": "severely underpowered small-n (see n/df); do NOT interpret significance; real inference is in WS3's comp panel"
+  },
+  "advertiser_count_note": null,
+  "gtv_independent_surfaces_bound": {
+    "value": "~20bps of GTV YoY gross-margin drag from 'publisher payments' (Q1'26)",
+    "tier": "proxy",
+    "note": "directional lower-bound fingerprint of off-platform/Carrot; NOT separately disclosed"
+  },
+  "interpretation": "WEAK C7: only ~3% of ad growth is take-rate-driven; ads mostly ride GTV. Lean on WS3."
+}

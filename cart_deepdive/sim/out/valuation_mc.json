@@ -1,0 +1,321 @@
+{
+  "workstream": "WS5_probabilistic_valuation",
+  "valuation_basis": "FY2027 SOTP streams x EXIT multiple (proxied by today's comps), discounted to PV at cost of equity, on SBC-diluted shares. Non-ad 'other' (8% of ad&other) valued at the transaction multiple.",
+  "double_count_check": {
+    "spot_multiple_on_current_sales_no_discount": 45.6,
+    "forward_sales_x_multiple_pv_diluted": 45.42,
+    "ratio_fwd_to_spot": 0.996,
+    "verdict": "no double-count: forward-sales growth offsets the PV discount + dilution; the multiple is treated as an FY-exit multiple proxied by today's comps, so discounting the forward EV to PV is the correct (single) time adjustment."
+  },
+  "scenario_bridge_pv": {
+    "bear": {
+      "per_share": 17.13,
+      "upside": -0.646
+    },
+    "base": {
+      "per_share": 45.42,
+      "upside": -0.061
+    },
+    "bull": {
+      "per_share": 101.26,
+      "upside": 1.093
+    }
+  },
+  "implied_ad_ev_sales_at_price": 4.35,
+  "breakeven_ad_ev_sales_pv": 6.67,
+  "ad_multiple_sensitivity_per_share_pv": {
+    "2": 27.66,
+    "3": 32.1,
+    "4": 36.54,
+    "6": 45.42,
+    "8": 54.31,
+    "10": 63.19,
+    "12": 72.07
+  },
+  "reframe_note": "At $48.39, the market implies the advertising stream is worth ~4.3x forward sales. On our PV+diluted basis CART is cheap only if that stream deserves > ~6.7x. The ad multiple is the single question that decides CART.",
+  "as_of": "2026-07-12",
+  "seed": 20260717,
+  "draws": 100000,
+  "val_year": 2027,
+  "price": 48.39,
+  "net_cash_M": 690.0,
+  "shares_M": 235.03,
+  "gtv_growth_cagr": {
+    "n": 100000,
+    "mean": 0.08613803251533794,
+    "sd": 0.03324256211196242,
+    "p5": 0.03144633719648883,
+    "p10": 0.04352607709969205,
+    "p25": 0.0637129003054096,
+    "p50": 0.08614054175759102,
+    "p75": 0.108568272974002,
+    "p90": 0.12875443256456615,
+    "p95": 0.1408357351016534,
+    "min": -0.05974433066528356,
+    "max": 0.2
+  },
+  "gtv_valyear_M": {
+    "n": 100000,
+    "mean": 43954.132052464716,
+    "sd": 2688.528355213312,
+    "p5": 39601.926687525614,
+    "p10": 40534.95097761025,
+    "p25": 42118.40263831158,
+    "p50": 43913.200314563124,
+    "p75": 45745.452676204586,
+    "p90": 47426.598445731106,
+    "p95": 48447.26583904682,
+    "min": 32909.0208596072,
+    "max": 53602.56
+  },
+  "transaction_rev_valyear_M": {
+    "n": 100000,
+    "mean": 3150.040669464582,
+    "sd": 208.97398735203728,
+    "p5": 2813.4700329477173,
+    "p10": 2884.7926031521497,
+    "p25": 3006.3096489642367,
+    "p50": 3146.2131483837784,
+    "p75": 3288.118497646813,
+    "p90": 3421.5807610743764,
+    "p95": 3501.9392056018573,
+    "min": 2284.6568407817113,
+    "max": 4011.068545521272
+  },
+  "ad_rev_valyear_M": {
+    "n": 100000,
+    "mean": 1438.4139213082278,
+    "sd": 129.49714388342542,
+    "p5": 1231.380275401324,
+    "p10": 1272.7642104676402,
+    "p25": 1346.6022674334617,
+    "p50": 1435.0901911987705,
+    "p75": 1525.9242882150634,
+    "p90": 1608.4177394993233,
+    "p95": 1657.68988906925,
+    "min": 977.2981529366408,
+    "max": 1957.8942800026066
+  },
+  "ev_total_M": {
+    "n": 100000,
+    "mean": 14372.824931977033,
+    "sd": 3336.52316225368,
+    "p5": 9180.899483025465,
+    "p10": 10165.031337747474,
+    "p25": 11980.39752695218,
+    "p50": 14182.883285340064,
+    "p75": 16602.299606451426,
+    "p90": 18854.86793545279,
+    "p95": 20148.92088010475,
+    "min": 4546.63064478139,
+    "max": 28692.370147961687
+  },
+  "ev_ads_M": {
+    "n": 100000,
+    "mean": 8821.49814309413,
+    "sd": 2841.0827802316635,
+    "p5": 4442.390381454512,
+    "p10": 5212.892502670765,
+    "p25": 6737.660297932327,
+    "p50": 8588.104192725972,
+    "p75": 10764.815626062194,
+    "p90": 12752.147246266657,
+    "p95": 13842.897612874713,
+    "min": 2314.513823002366,
+    "max": 19922.497830255288
+  },
+  "ev_txn_M": {
+    "n": 100000,
+    "mean": 5551.326788882901,
+    "sd": 1662.586422896189,
+    "p5": 2996.7000488886974,
+    "p10": 3443.3157317234004,
+    "p25": 4314.673934127828,
+    "p50": 5406.557104729713,
+    "p75": 6700.049292997795,
+    "p90": 7886.46266022336,
+    "p95": 8503.390344941561,
+    "min": 1700.0551702234911,
+    "max": 11383.959803743493
+  },
+  "per_share": {
+    "n": 100000,
+    "mean": 50.14425748819551,
+    "sd": 11.139406886443641,
+    "p5": 32.833120596406275,
+    "p10": 36.106584493834426,
+    "p25": 42.14658553109322,
+    "p50": 49.48700179615048,
+    "p75": 57.603717121289925,
+    "p90": 65.12539502877122,
+    "p95": 69.3916740181823,
+    "min": 17.48377949649508,
+    "max": 96.7684595969221
+  },
+  "per_share_fy_forward": {
+    "n": 100000,
+    "mean": 61.40450857049706,
+    "sd": 13.618190807805547,
+    "p5": 40.2215773624023,
+    "p10": 44.25481877963099,
+    "p25": 51.634942276601635,
+    "p50": 60.63087183804613,
+    "p75": 70.51355487961538,
+    "p90": 79.7003001381811,
+    "p95": 84.98226164337152,
+    "min": 21.34969961956011,
+    "max": 119.5140737835037
+  },
+  "upside_vs_price": {
+    "n": 100000,
+    "mean": 0.0362524796072641,
+    "sd": 0.23020059695068487,
+    "p5": -0.32148955163450565,
+    "p10": -0.2538420232726922,
+    "p25": -0.12902282432128076,
+    "p50": 0.0226700102531614,
+    "p75": 0.1904053961828875,
+    "p90": 0.34584407994980837,
+    "p95": 0.43400855586241577,
+    "min": -0.6386902356582955,
+    "max": 0.9997615126456314
+  },
+  "p_undervalued_at_price": 0.5386,
+  "p_undervalued_caveat": "Conditional on the priors \u2014 chiefly the ad EV/Sales prior (mode 6.0x, support 2.0-12.0x). The ad multiple alone drives ~2/3 of per-share variance; read this probability alongside the break-even ad multiple and the scenario bridge, not as unconditional.",
+  "ads_share_of_ev": 0.614,
+  "sobol_variance_decomposition": {
+    "names": [
+      "GTV growth",
+      "transaction take",
+      "ad on-take 2030",
+      "offplat growth",
+      "ad EV/Sales",
+      "txn EV/Sales",
+      "cost of equity",
+      "SBC dilution"
+    ],
+    "S1": [
+      0.045,
+      0.002,
+      0.04,
+      0.002,
+      0.662,
+      0.232,
+      0.004,
+      0.002
+    ],
+    "ST": [
+      0.049,
+      0.002,
+      0.047,
+      0.002,
+      0.672,
+      0.233,
+      0.004,
+      0.002
+    ]
+  },
+  "variance_by_group": {
+    "GTV": 0.049,
+    "ad_monetization": 0.048,
+    "transaction_take": 0.002,
+    "multiples": 0.895,
+    "discount_and_dilution": 0.007
+  },
+  "provenance": [
+    {
+      "module": "WS5_valuation_mc",
+      "key": "gtv_2025_M",
+      "value": 37224,
+      "low": null,
+      "high": null,
+      "unit": "$M",
+      "period": "",
+      "tier": "disclosed",
+      "source": "CART FY2025 press release",
+      "url": "",
+      "note": ""
+    },
+    {
+      "module": "WS5_valuation_mc",
+      "key": "transaction_take_2025",
+      "value": 0.072,
+      "low": null,
+      "high": null,
+      "unit": "frac",
+      "period": "",
+      "tier": "disclosed",
+      "source": "CART FY2025",
+      "url": "",
+      "note": ""
+    },
+    {
+      "module": "WS5_valuation_mc",
+      "key": "ad_rev_2025_M",
+      "value": 1065,
+      "low": null,
+      "high": null,
+      "unit": "$M",
+      "period": "",
+      "tier": "disclosed",
+      "source": "CART FY2025",
+      "url": "",
+      "note": ""
+    },
+    {
+      "module": "WS5_valuation_mc",
+      "key": "offplat_rev_2025_M",
+      "value": 97.2,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "modeled",
+      "source": "computed here",
+      "url": "",
+      "note": "ad_rev - GTV*on_take; GTV-independent base"
+    },
+    {
+      "module": "WS5_valuation_mc",
+      "key": "gtv_growth_cagr_prior",
+      "value": {
+        "mean": 0.0861,
+        "sd": 0.0333
+      },
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "modeled",
+      "source": "computed here",
+      "url": "",
+      "note": "WS2 elasticity-implied GTV growth + WS3 1P/3P share adjustment"
+    },
+    {
+      "module": "WS5_valuation_mc",
+      "key": "implied_ad_ev_sales_at_current_price",
+      "value": 4.35,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "modeled",
+      "source": "computed here",
+      "url": "",
+      "note": "forward ad EV/Sales the market implies at $48.39 (spot EV, txn at 1.5x); the crux of the CART debate"
+    },
+    {
+      "module": "WS5_valuation_mc",
+      "key": "breakeven_ad_ev_sales_pv",
+      "value": 6.67,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "modeled",
+      "source": "computed here",
+      "url": "",
+      "note": "ad EV/Sales at which PV+diluted intrinsic value = current price; above this CART is cheap on our basis"
+    }
+  ]
+}

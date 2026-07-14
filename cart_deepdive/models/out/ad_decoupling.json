@@ -1,0 +1,303 @@
+{
+  "workstream": "WS4_ad_business_and_decoupling",
+  "as_of": "2026-07-12",
+  "seed": 20260716,
+  "draws": 60000,
+  "decoupling_verdict": {
+    "p_ad_robust_given_gtv_flat_or_declining": 0.9514,
+    "gtv_independent_share_of_ad_growth": {
+      "n": 60000,
+      "mean": 0.7428886686621854,
+      "sd": 0.5361479211369441,
+      "p5": 0.22495687067352696,
+      "p10": 0.3027880290806508,
+      "p25": 0.4049274126954646,
+      "p50": 0.6029347786321884,
+      "p75": 1.0030505673526326,
+      "p90": 1.5295686139749578,
+      "p95": 1.8823497460789493,
+      "min": -2.0,
+      "max": 2.0
+    },
+    "interpretation": "Share of projected ad-revenue growth attributable to take-rate expansion + off-platform/new surfaces rather than CART's own GTV."
+  },
+  "ad_rev_2030_M": {
+    "n": 60000,
+    "mean": 1941.3199765476286,
+    "sd": 517.5702153085484,
+    "p5": 1211.5852951502475,
+    "p10": 1318.1397589409207,
+    "p25": 1540.424576080917,
+    "p50": 1872.546003539125,
+    "p75": 2291.711764545862,
+    "p90": 2668.698995594348,
+    "p95": 2893.4408159911613,
+    "min": 791.9859524060113,
+    "max": 3829.9431185031503
+  },
+  "ad_ev_valyear_M": {
+    "n": 60000,
+    "mean": 8965.788116147196,
+    "sd": 2978.8887954667557,
+    "p5": 4462.880792192562,
+    "p10": 5232.203982702274,
+    "p25": 6758.327223102549,
+    "p50": 8704.22891572756,
+    "p75": 10944.412832773043,
+    "p90": 13052.49714369638,
+    "p95": 14271.684831892064,
+    "min": 2088.1889296888967,
+    "max": 20942.528046275285
+  },
+  "scenario_matrix": {
+    "GTV_decline|take_compress": {
+      "ad_rev_2030_M": 1037.1,
+      "vs_2025_pct": -0.0262,
+      "gtv_independent_share": null,
+      "gtv_indep_note": "ad growth ~0; share undefined"
+    },
+    "GTV_decline|take_stall": {
+      "ad_rev_2030_M": 1165.0,
+      "vs_2025_pct": 0.0939,
+      "gtv_independent_share": 2.367,
+      "gtv_indep_note": null
+    },
+    "GTV_decline|take_drift": {
+      "ad_rev_2030_M": 1484.7,
+      "vs_2025_pct": 0.394,
+      "gtv_independent_share": 1.451,
+      "gtv_indep_note": null
+    },
+    "GTV_decline|take_reach": {
+      "ad_rev_2030_M": 1804.3,
+      "vs_2025_pct": 0.6942,
+      "gtv_independent_share": 1.327,
+      "gtv_indep_note": null
+    },
+    "GTV_flat|take_compress": {
+      "ad_rev_2030_M": 1152.8,
+      "vs_2025_pct": 0.0825,
+      "gtv_independent_share": 1.0,
+      "gtv_indep_note": null
+    },
+    "GTV_flat|take_stall": {
+      "ad_rev_2030_M": 1301.7,
+      "vs_2025_pct": 0.2223,
+      "gtv_independent_share": 1.0,
+      "gtv_indep_note": null
+    },
+    "GTV_flat|take_drift": {
+      "ad_rev_2030_M": 1674.0,
+      "vs_2025_pct": 0.5718,
+      "gtv_independent_share": 1.0,
+      "gtv_indep_note": null
+    },
+    "GTV_flat|take_reach": {
+      "ad_rev_2030_M": 2046.2,
+      "vs_2025_pct": 0.9213,
+      "gtv_independent_share": 1.0,
+      "gtv_indep_note": null
+    },
+    "GTV_base|take_compress": {
+      "ad_rev_2030_M": 1537.2,
+      "vs_2025_pct": 0.4434,
+      "gtv_independent_share": 0.186,
+      "gtv_indep_note": null
+    },
+    "GTV_base|take_stall": {
+      "ad_rev_2030_M": 1755.9,
+      "vs_2025_pct": 0.6488,
+      "gtv_independent_share": 0.343,
+      "gtv_indep_note": null
+    },
+    "GTV_base|take_drift": {
+      "ad_rev_2030_M": 2302.9,
+      "vs_2025_pct": 1.1623,
+      "gtv_independent_share": 0.492,
+      "gtv_indep_note": null
+    },
+    "GTV_base|take_reach": {
+      "ad_rev_2030_M": 2849.8,
+      "vs_2025_pct": 1.6759,
+      "gtv_independent_share": 0.55,
+      "gtv_indep_note": null
+    },
+    "GTV_bull|take_compress": {
+      "ad_rev_2030_M": 1777.1,
+      "vs_2025_pct": 0.6687,
+      "gtv_independent_share": 0.123,
+      "gtv_indep_note": null
+    },
+    "GTV_bull|take_stall": {
+      "ad_rev_2030_M": 2039.5,
+      "vs_2025_pct": 0.9151,
+      "gtv_independent_share": 0.243,
+      "gtv_indep_note": null
+    },
+    "GTV_bull|take_drift": {
+      "ad_rev_2030_M": 2695.5,
+      "vs_2025_pct": 1.531,
+      "gtv_independent_share": 0.373,
+      "gtv_indep_note": null
+    },
+    "GTV_bull|take_reach": {
+      "ad_rev_2030_M": 3351.6,
+      "vs_2025_pct": 2.147,
+      "gtv_independent_share": 0.429,
+      "gtv_indep_note": null
+    }
+  },
+  "advertiser": {
+    "arpu_2025_usd": 118333.0,
+    "arpu_2030_usd": {
+      "n": 60000,
+      "mean": 127744.56296765944,
+      "sd": 39103.628069695034,
+      "p5": 73591.61718134898,
+      "p10": 81850.0614538782,
+      "p25": 98265.93014401263,
+      "p50": 122292.68374675579,
+      "p75": 151911.97438285145,
+      "p90": 181826.56270795024,
+      "p95": 200628.12616513792,
+      "min": 41103.70284640667,
+      "max": 304830.0436871916
+    },
+    "advertisers_2030": {
+      "n": 60000,
+      "mean": 15530.93326308716,
+      "sd": 2328.474301360804,
+      "p5": 12152.913157952667,
+      "p10": 12681.147373037782,
+      "p25": 13783.59107863638,
+      "p50": 15203.631380264447,
+      "p75": 17083.353953464408,
+      "p90": 18903.045555978882,
+      "p95": 19877.13162274786,
+      "min": 10959.193174483924,
+      "max": 22351.728257164847
+    },
+    "note": "retention {modeled} on benchmark prior; true churn {unavailable}"
+  },
+  "sobol_tornado_ad_rev_2030": {
+    "names": [
+      "GTV growth",
+      "on-take 2030",
+      "offplat growth",
+      "offplat base",
+      "adv net growth"
+    ],
+    "S1": [
+      0.551,
+      0.362,
+      0.046,
+      0.014,
+      0.0
+    ],
+    "ST": [
+      0.576,
+      0.387,
+      0.048,
+      0.016,
+      0.0
+    ]
+  },
+  "provenance": [
+    {
+      "module": "WS4_ad_decoupling",
+      "key": "gtv_2025_M",
+      "value": 37224.0,
+      "low": null,
+      "high": null,
+      "unit": "$M",
+      "period": "",
+      "tier": "disclosed",
+      "source": "CART KPI (base model)",
+      "url": "",
+      "note": "GTV not XBRL-tagged; from base-model calibration"
+    },
+    {
+      "module": "WS4_ad_decoupling",
+      "key": "ad_rev_2025_M",
+      "value": 1065.0,
+      "low": null,
+      "high": null,
+      "unit": "$M",
+      "period": "",
+      "tier": "disclosed",
+      "source": "CART Q4/FY2025 release",
+      "url": "",
+      "note": "disclosed 'advertising & other'; bundles a small non-ad 'other' component"
+    },
+    {
+      "module": "WS4_ad_decoupling",
+      "key": "on_platform_take_2025",
+      "value": 0.026,
+      "low": null,
+      "high": null,
+      "unit": "frac",
+      "period": "",
+      "tier": "benchmark",
+      "source": "Stratably/eMarketer + brief",
+      "url": "",
+      "note": ""
+    },
+    {
+      "module": "WS4_ad_decoupling",
+      "key": "offplat_rev_2025_M",
+      "value": 97.17600000000004,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "modeled",
+      "source": "computed here",
+      "url": "",
+      "note": "solved: ad_rev - GTV*on_take; GTV-independent base (Carrot/Caper/off-platform)"
+    },
+    {
+      "module": "WS4_ad_decoupling",
+      "key": "offplat_growth",
+      "value": {
+        "dist": "triangular",
+        "low": 0.05,
+        "mode": 0.28,
+        "high": 0.45
+      },
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "benchmark",
+      "source": "new-surface growth prior",
+      "url": "",
+      "note": "Carrot/Caper/off-platform, small fast-growing base"
+    },
+    {
+      "module": "WS4_ad_decoupling",
+      "key": "advertiser_true_churn",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "unavailable",
+      "source": "needs advertiser panel",
+      "url": "",
+      "note": "retention modeled on benchmark prior"
+    },
+    {
+      "module": "WS4_ad_decoupling",
+      "key": "ad_incrementality_true",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "unavailable",
+      "source": "needs geo/ghost-ad holdouts",
+      "url": "",
+      "note": "only case-study lift is public"
+    }
+  ]
+}

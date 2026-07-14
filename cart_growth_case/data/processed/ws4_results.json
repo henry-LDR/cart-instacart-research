@@ -1,0 +1,138 @@
+{
+  "workstream": "WS4_macro_adjusted_cpg_ad_demand",
+  "as_of": "2026-07-12",
+  "downgrade_note": "IR-only: primary signal is STRUCTURED annual advertising expense from 10-Ks (12 CPGs); full-transcript NLP intent index not feasible -> C8 capped at PARTIAL. Annual frequency; fiscal-year-ends differ across names (approximation).",
+  "n_years": 13,
+  "window": [
+    2013,
+    2025
+  ],
+  "companies_covered": [
+    "PG",
+    "MDLZ",
+    "PEP",
+    "KO",
+    "GIS",
+    "KHC",
+    "CL",
+    "KMB",
+    "CLX",
+    "CHD",
+    "CAG",
+    "KVUE"
+  ],
+  "basket_ad_growth_median_by_year": {
+    "2013": 0.044,
+    "2014": -0.0366,
+    "2015": -0.0299,
+    "2016": 0.0,
+    "2017": -0.0256,
+    "2018": 0.0,
+    "2019": 0.0654,
+    "2020": 0.1029,
+    "2021": 0.1183,
+    "2022": -0.0366,
+    "2023": 0.1799,
+    "2024": 0.0577,
+    "2025": -0.0297
+  },
+  "basket_ad_to_sales_median_by_year": {
+    "2012": 0.0518,
+    "2013": 0.0488,
+    "2014": 0.0453,
+    "2015": 0.052,
+    "2016": 0.094,
+    "2017": 0.0482,
+    "2018": 0.0452,
+    "2019": 0.0726,
+    "2020": 0.0713,
+    "2021": 0.079,
+    "2022": 0.093,
+    "2023": 0.0976,
+    "2024": 0.1084,
+    "2025": 0.1084
+  },
+  "macro_adjustment_spec_parsimonious": {
+    "n": 13,
+    "df_resid": 9,
+    "r2": 0.10690362104539675,
+    "r2_adj": -0.19079517193947093,
+    "coefs": {
+      "sentiment": {
+        "beta": -0.015476131096694105,
+        "se": 0.2990650782793565,
+        "p": 0.9587291931008066,
+        "ci": [
+          -0.6016329135578848,
+          0.5706806513644966
+        ]
+      },
+      "real_pce_g": {
+        "beta": -0.0595739828715681,
+        "se": 0.20052057432813616,
+        "p": 0.7663927524071585,
+        "ci": [
+          -0.45258708671400194,
+          0.3334391209708657
+        ]
+      },
+      "commodity_cost_g": {
+        "beta": 0.3292806775266704,
+        "se": 0.22864705945897437,
+        "p": 0.14983162773749564,
+        "ci": [
+          -0.11885932418390766,
+          0.7774206792372484
+        ]
+      }
+    },
+    "note": "standardized coefs; HAC/Newey-West SE maxlags=1"
+  },
+  "macro_adjustment_spec_macroPC": {
+    "n": 13,
+    "df_resid": 11,
+    "r2": 0.035857658827289085,
+    "r2_adj": -0.051791644915684554,
+    "coefs": {
+      "macro_pc1": {
+        "beta": 0.1893611861688899,
+        "se": 0.20233879121984094,
+        "p": 0.3493442436014026,
+        "ci": [
+          -0.20721555729736765,
+          0.5859379296351475
+        ]
+      }
+    },
+    "note": "standardized coefs; HAC/Newey-West SE maxlags=1"
+  },
+  "macro_adjusted_residual_by_year": {
+    "2013": 0.0376,
+    "2014": -0.0863,
+    "2015": -0.0323,
+    "2016": -0.0353,
+    "2017": -0.0247,
+    "2018": -0.0113,
+    "2019": 0.0431,
+    "2020": 0.0627,
+    "2021": 0.074,
+    "2022": -0.0716,
+    "2023": 0.1368,
+    "2024": -0.0234,
+    "2025": -0.0695
+  },
+  "recent_residual_2023plus": {
+    "2023": 0.1368,
+    "2024": -0.0234,
+    "2025": -0.0695
+  },
+  "recent_residual_mean": 0.0147,
+  "latest_year_residual": {
+    "year": 2025,
+    "value": -0.0695
+  },
+  "residual_direction_2023_to_latest": -0.2063,
+  "residual_trend_per_year_fullseries": 0.0028,
+  "macro_fit_weak": true,
+  "interpretation": "does NOT support C8 (leans REFUTED/UNTESTABLE): the latest (2025) macro-adjusted CPG ad demand is -7.0% \u2014 spend fell MORE than macro explains \u2014 and the residual DIRECTION 2023->2025 is -20.6% (falling). Note the 2023-2025 MEAN residual is +1.5% (mildly positive) \u2014 but that average is carried entirely by a strong, now-stale 2023 print, and every year since has been negative and falling; the trend, not the 3-point average, is the relevant test of 'strength emerging now.' The 'macro masks underlying strength' claim is not supported by the structured annual signal. Caveat: the macro model is weak (R2=0.11, no significant control, n=13), so it has little power to strip macro out; the forward-guidance/intent signal that could better test C8 needs transcripts (UNAVAILABLE under IR-only). Net: C8 largely UNTESTABLE from structured data, and what data exists leans against the claim."
+}

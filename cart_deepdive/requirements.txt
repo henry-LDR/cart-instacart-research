@@ -1,0 +1,7 @@
+# CART deep-dive — standalone. Python 3.11+ (developed on 3.13).
+#   python -m pip install -r requirements.txt
+#   python run_all.py
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+# matplotlib optional (not required by the pipeline)

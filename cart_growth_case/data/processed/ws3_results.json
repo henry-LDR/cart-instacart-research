@@ -1,0 +1,193 @@
+{
+  "workstream": "WS3_comp_panel_decoupling",
+  "as_of": "2026-07-12",
+  "companies_in_panel": [
+    "CART",
+    "ETSY",
+    "EBAY",
+    "MELI",
+    "AMZN"
+  ],
+  "per_company": {
+    "CART": {
+      "status": "ok",
+      "n": 7,
+      "slope_ad_on_gmv": 0.24,
+      "median_wedge_ad_minus_gmv": 0.003,
+      "mean_ad_g": 0.117,
+      "mean_gmv_g": 0.111,
+      "quarters_ads_grew_while_gmv_flat_or_down": 0,
+      "adf_ad_g_p": null,
+      "adf_gmv_g_p": null,
+      "kpss_ad_g_p": null,
+      "kpss_gmv_g_p": null
+    },
+    "DASH": {
+      "status": "insufficient overlap",
+      "n": 0,
+      "ad_g_n": 0,
+      "gmv_g_n": 10
+    },
+    "UBER": {
+      "status": "insufficient overlap",
+      "n": 1,
+      "ad_g_n": 1,
+      "gmv_g_n": 10
+    },
+    "ETSY": {
+      "status": "ok",
+      "n": 10,
+      "slope_ad_on_gmv": 0.092,
+      "median_wedge_ad_minus_gmv": 0.139,
+      "mean_ad_g": 0.076,
+      "mean_gmv_g": -0.051,
+      "quarters_ads_grew_while_gmv_flat_or_down": 7,
+      "adf_ad_g_p": 0.5352506337458847,
+      "adf_gmv_g_p": 3.925743533352435e-27,
+      "kpss_ad_g_p": 0.1,
+      "kpss_gmv_g_p": 0.0329712217733623
+    },
+    "EBAY": {
+      "status": "ok",
+      "n": 8,
+      "slope_ad_on_gmv": 0.508,
+      "median_wedge_ad_minus_gmv": 0.142,
+      "mean_ad_g": 0.233,
+      "mean_gmv_g": 0.06,
+      "quarters_ads_grew_while_gmv_flat_or_down": 4,
+      "adf_ad_g_p": 0.01564068315046988,
+      "adf_gmv_g_p": 1.0,
+      "kpss_ad_g_p": 0.1,
+      "kpss_gmv_g_p": 0.03975846993556015
+    },
+    "MELI": {
+      "status": "ok",
+      "n": 3,
+      "slope_ad_on_gmv": 3.462,
+      "median_wedge_ad_minus_gmv": 0.302,
+      "mean_ad_g": 0.493,
+      "mean_gmv_g": 0.182,
+      "quarters_ads_grew_while_gmv_flat_or_down": 0,
+      "adf_ad_g_p": null,
+      "adf_gmv_g_p": 0.253350167579894,
+      "kpss_ad_g_p": null,
+      "kpss_gmv_g_p": 0.1
+    },
+    "AMZN": {
+      "status": "ok",
+      "n": 10,
+      "slope_ad_on_gmv": 1.15,
+      "median_wedge_ad_minus_gmv": 0.123,
+      "mean_ad_g": 0.219,
+      "mean_gmv_g": 0.097,
+      "quarters_ads_grew_while_gmv_flat_or_down": 0,
+      "adf_ad_g_p": 0.0002927873374542415,
+      "adf_gmv_g_p": 0.7780452179425825,
+      "kpss_ad_g_p": 0.1,
+      "kpss_gmv_g_p": 0.1
+    },
+    "WMT": {
+      "status": "insufficient overlap",
+      "n": 0,
+      "ad_g_n": 0,
+      "gmv_g_n": 0
+    }
+  },
+  "panel_regression": {
+    "n": 38,
+    "entities": 5,
+    "within_r2": 0.1661143501543232,
+    "overall_r2": 0.29339887465273673,
+    "coefs": {
+      "gmv_g": {
+        "beta": 0.4807404250868896,
+        "se": 0.23956576240061903,
+        "p": 0.05667523765101046,
+        "ci": [
+          -0.014839112498992557,
+          0.9763199626727717
+        ]
+      }
+    },
+    "note": "entity+time FE, clustered-by-entity SE"
+  },
+  "decoupling_wedge_ranking_desc": [
+    [
+      "MELI",
+      0.302
+    ],
+    [
+      "EBAY",
+      0.142
+    ],
+    [
+      "ETSY",
+      0.139
+    ],
+    [
+      "AMZN",
+      0.123
+    ],
+    [
+      "CART",
+      0.003
+    ]
+  ],
+  "cart_placement": {
+    "cart_slope": 0.24,
+    "cart_wedge": 0.003,
+    "n_comps_with_positive_wedge": 5,
+    "n_comps_total": 5
+  },
+  "wedges_by_quarter": {
+    "CART": {
+      "8098": 0.0,
+      "8099": 0.003,
+      "8100": 0.042,
+      "8101": 0.01,
+      "8102": -0.011,
+      "8103": -0.038,
+      "8104": 0.03
+    },
+    "ETSY": {
+      "8095": 0.1,
+      "8096": 0.069,
+      "8097": 0.03,
+      "8098": 0.103,
+      "8099": 0.149,
+      "8100": 0.141,
+      "8101": 0.201,
+      "8102": 0.193,
+      "8103": 0.138,
+      "8104": 0.149
+    },
+    "EBAY": {
+      "8095": 0.313,
+      "8096": 0.287,
+      "8098": 0.13,
+      "8099": 0.14,
+      "8100": 0.123,
+      "8102": 0.154,
+      "8103": 0.092,
+      "8104": 0.144
+    },
+    "MELI": {
+      "8096": 0.432,
+      "8097": 0.302,
+      "8098": 0.201
+    },
+    "AMZN": {
+      "8095": 0.137,
+      "8096": 0.14,
+      "8097": 0.122,
+      "8098": 0.105,
+      "8099": 0.101,
+      "8100": 0.125,
+      "8101": 0.117,
+      "8102": 0.128,
+      "8103": 0.129,
+      "8104": 0.112
+    }
+  },
+  "interpretation": "Panel ad-to-GMV beta=0.48 (CI [-0.014839112498992557, 0.9763199626727717]), within-R2=0.17, n=38 across 5 entities. 5/5 comps show a POSITIVE median decoupling wedge (ads outgrow GMV). SUPPORTS C9: beta<1 and a large idiosyncratic component => ads decouple from and outgrow GMV across marketplaces."
+}

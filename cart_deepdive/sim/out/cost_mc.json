@@ -1,0 +1,327 @@
+{
+  "workstream": "WS1_delivered_cost_monte_carlo",
+  "as_of": "2026-07-12",
+  "seed": 20260712,
+  "draws": 80000,
+  "honesty": "Prices are MODELED (parameterized), not observed. Component priors are {benchmark}, calibrated to published fee studies and the case brief. No live per-item prices were scraped.",
+  "premium_over_instore": {
+    "CART": {
+      "n": 75958,
+      "mean": 0.3016063757590805,
+      "sd": 0.14027805907372065,
+      "p5": 0.14742693352792258,
+      "p10": 0.19169548900634276,
+      "p25": 0.22028948268072196,
+      "p50": 0.251029813229122,
+      "p75": 0.3721609593909037,
+      "p90": 0.5120011406715487,
+      "p95": 0.5841334342818632,
+      "min": -0.4316903952711294,
+      "max": 1.048242294249068
+    },
+    "DASH": {
+      "n": 68086,
+      "mean": 0.3510639475080782,
+      "sd": 0.10683309376746754,
+      "p5": 0.2006015257320794,
+      "p10": 0.27129584132172746,
+      "p25": 0.31061271937066026,
+      "p50": 0.34301371721553486,
+      "p75": 0.3895181544228751,
+      "p90": 0.4744815770700015,
+      "p95": 0.5321448099605326,
+      "min": -0.5493765991574849,
+      "max": 0.9078650011516438
+    },
+    "UBER": {
+      "n": 64065,
+      "mean": 0.28013371071945503,
+      "sd": 0.13006113204246225,
+      "p5": 0.125941254735994,
+      "p10": 0.17436924588158256,
+      "p25": 0.21526924768025446,
+      "p50": 0.2595460538069876,
+      "p75": 0.32764737677293176,
+      "p90": 0.44645794436629005,
+      "p95": 0.5237784440368445,
+      "min": -0.6775890309970177,
+      "max": 1.0620794159707194
+    },
+    "WMT1P": {
+      "n": 72060,
+      "mean": 0.1255871115870484,
+      "sd": 0.20304983166808083,
+      "p5": -0.05652158135455082,
+      "p10": -0.018123711869361153,
+      "p25": 0.005239591846145364,
+      "p50": 0.02100188827656224,
+      "p75": 0.26597809007677875,
+      "p90": 0.4484671151863418,
+      "p95": 0.543034401355106,
+      "min": -0.39457509412708314,
+      "max": 1.1865260988514916
+    }
+  },
+  "p_cart_cheapest_vs_3P": 0.5117,
+  "p_cart_cheapest_by_segment": {
+    "small_topup|member": 0.3253,
+    "small_topup|nonmember": 0.2386,
+    "mid|member": 0.8394,
+    "mid|nonmember": 0.5517,
+    "weekly_haul|member": 0.7427,
+    "weekly_haul|nonmember": 0.5763
+  },
+  "pairwise_diff_usd": {
+    "CART_minus_DASH": {
+      "n": 64640,
+      "mean": -8.784843912727482,
+      "sd": 10.701154451495794,
+      "p5": -29.985020190559005,
+      "p10": -24.396496728408916,
+      "p25": -14.588848273143782,
+      "p50": -6.9161424609530044,
+      "p75": -0.3951560079331742,
+      "p90": 3.048798844683302,
+      "p95": 4.590991108757513,
+      "min": -59.17253369787011,
+      "max": 12.34653002382586
+    },
+    "CART_minus_UBER": {
+      "n": 60796,
+      "mean": -0.4422654408993579,
+      "sd": 6.530913863622388,
+      "p5": -11.737388234389599,
+      "p10": -8.500918786099206,
+      "p25": -4.07007508508644,
+      "p50": 0.0030521689784528405,
+      "p75": 3.827581819995487,
+      "p90": 6.989797564531589,
+      "p95": 8.822977278323187,
+      "min": -51.44062065778843,
+      "max": 34.6651765509439
+    },
+    "note": "positive = CART more expensive; both-available draws only"
+  },
+  "sobol_gap_attribution": {
+    "names": [
+      "CART markup",
+      "CART service%",
+      "CART delivery",
+      "comp markup",
+      "comp service%",
+      "comp delivery",
+      "subtotal",
+      "CART member"
+    ],
+    "S1": [
+      0.081,
+      0.035,
+      0.04,
+      0.143,
+      0.11,
+      0.121,
+      0.271,
+      0.119
+    ],
+    "ST": [
+      0.09,
+      0.04,
+      0.079,
+      0.159,
+      0.122,
+      0.121,
+      0.312,
+      0.158
+    ]
+  },
+  "provenance": [
+    {
+      "module": "WS1_cost_mc",
+      "key": "CART_markup_range",
+      "value": [
+        0.12,
+        0.15,
+        0.18
+      ],
+      "low": null,
+      "high": null,
+      "unit": "frac",
+      "period": "",
+      "tier": "benchmark",
+      "source": "fee studies / brief priors",
+      "url": "",
+      "note": "3P shelf markup over in-store; WMT1P ~0 (1P)"
+    },
+    {
+      "module": "WS1_cost_mc",
+      "key": "CART_service_pct_range",
+      "value": [
+        0.05,
+        0.07,
+        0.09
+      ],
+      "low": null,
+      "high": null,
+      "unit": "frac",
+      "period": "",
+      "tier": "benchmark",
+      "source": "platform fee pages / studies",
+      "url": "",
+      "note": ""
+    },
+    {
+      "module": "WS1_cost_mc",
+      "key": "CART_availability",
+      "value": 0.95,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "proxy",
+      "source": "retailer-coverage proxy",
+      "url": "",
+      "note": "CART widest network incl Costco/ALDI; DASH/UBER narrower"
+    },
+    {
+      "module": "WS1_cost_mc",
+      "key": "DASH_markup_range",
+      "value": [
+        0.16,
+        0.2,
+        0.24
+      ],
+      "low": null,
+      "high": null,
+      "unit": "frac",
+      "period": "",
+      "tier": "benchmark",
+      "source": "fee studies / brief priors",
+      "url": "",
+      "note": "3P shelf markup over in-store; WMT1P ~0 (1P)"
+    },
+    {
+      "module": "WS1_cost_mc",
+      "key": "DASH_service_pct_range",
+      "value": [
+        0.08,
+        0.12,
+        0.15
+      ],
+      "low": null,
+      "high": null,
+      "unit": "frac",
+      "period": "",
+      "tier": "benchmark",
+      "source": "platform fee pages / studies",
+      "url": "",
+      "note": ""
+    },
+    {
+      "module": "WS1_cost_mc",
+      "key": "DASH_availability",
+      "value": 0.85,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "proxy",
+      "source": "retailer-coverage proxy",
+      "url": "",
+      "note": "CART widest network incl Costco/ALDI; DASH/UBER narrower"
+    },
+    {
+      "module": "WS1_cost_mc",
+      "key": "UBER_markup_range",
+      "value": [
+        0.0,
+        0.06,
+        0.14
+      ],
+      "low": null,
+      "high": null,
+      "unit": "frac",
+      "period": "",
+      "tier": "benchmark",
+      "source": "fee studies / brief priors",
+      "url": "",
+      "note": "3P shelf markup over in-store; WMT1P ~0 (1P)"
+    },
+    {
+      "module": "WS1_cost_mc",
+      "key": "UBER_service_pct_range",
+      "value": [
+        0.12,
+        0.15,
+        0.18
+      ],
+      "low": null,
+      "high": null,
+      "unit": "frac",
+      "period": "",
+      "tier": "benchmark",
+      "source": "platform fee pages / studies",
+      "url": "",
+      "note": ""
+    },
+    {
+      "module": "WS1_cost_mc",
+      "key": "UBER_availability",
+      "value": 0.8,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "proxy",
+      "source": "retailer-coverage proxy",
+      "url": "",
+      "note": "CART widest network incl Costco/ALDI; DASH/UBER narrower"
+    },
+    {
+      "module": "WS1_cost_mc",
+      "key": "WMT1P_markup_range",
+      "value": [
+        0.0,
+        0.0,
+        0.02
+      ],
+      "low": null,
+      "high": null,
+      "unit": "frac",
+      "period": "",
+      "tier": "benchmark",
+      "source": "fee studies / brief priors",
+      "url": "",
+      "note": "3P shelf markup over in-store; WMT1P ~0 (1P)"
+    },
+    {
+      "module": "WS1_cost_mc",
+      "key": "WMT1P_service_pct_range",
+      "value": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "low": null,
+      "high": null,
+      "unit": "frac",
+      "period": "",
+      "tier": "benchmark",
+      "source": "platform fee pages / studies",
+      "url": "",
+      "note": ""
+    },
+    {
+      "module": "WS1_cost_mc",
+      "key": "WMT1P_availability",
+      "value": 0.9,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "proxy",
+      "source": "retailer-coverage proxy",
+      "url": "",
+      "note": "CART widest network incl Costco/ALDI; DASH/UBER narrower"
+    }
+  ]
+}

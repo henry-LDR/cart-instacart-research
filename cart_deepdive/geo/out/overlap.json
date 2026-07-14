@@ -1,0 +1,135 @@
+{
+  "workstream": "WS3_1P_vs_3P_overlap",
+  "as_of": "2026-07-12",
+  "seed": 20260715,
+  "honesty": "True household 1P/3P share-of-wallet overlap is UNAVAILABLE without paid panels. All evidence here is proxy/modeled and labeled as such.",
+  "cross_elasticity_direct_test": {
+    "CART_vs_1P_Walmart": 0.06315580408546792,
+    "CART_vs_in_store": 0.4948535732256017,
+    "reading": "CART demand is FAR more sensitive to in-store prices than to 1P (Walmart) prices \u2014 the primary competition is the convenience-vs-DIY-shopping decision, not a head-to-head war with Walmart's 1P grocery."
+  },
+  "demographic_separation_proxy": {
+    "income_overlap_CART_WMT": 0.875,
+    "income_overlap_CART_PRIME": 0.989,
+    "urbanicity": {
+      "CART": 0.66,
+      "WMT": 0.42,
+      "PRIME": 0.58
+    },
+    "reading": "CART skews higher-income/urban; Walmart skews value/suburban-rural \u2014 partially separable bases (moderate, not zero, overlap)."
+  },
+  "geospatial_proxy": {
+    "corr_CARTpen_vs_WMTdensity": -0.398,
+    "reading": "Negative correlation in the PROXY panel: CART penetration concentrates where Walmart density is lower (urban/affluent). Illustrative only."
+  },
+  "separability_score": 0.466,
+  "verdict_label": "NEUTRAL / partial overlap",
+  "verdict": "[NEUTRAL / partial overlap, score 0.47] CART primarily converts in-store shopping to delivery among higher-income urban households rather than taking Walmart's 1P share head-to-head. This makes GTV growth more of a 'grow-the-pie' story than a share war, but the bases are not disjoint and true overlap requires panel data.",
+  "gtv_share_adjustment_annual": {
+    "n": 40000,
+    "mean": -0.0003932295822208363,
+    "sd": 0.015051334643968356,
+    "p5": -0.02512399465889965,
+    "p10": -0.0196609759327578,
+    "p25": -0.010507153334918725,
+    "p50": -0.000352334071613841,
+    "p75": 0.009777790528742374,
+    "p90": 0.018894370581272916,
+    "p95": 0.024479968456652915,
+    "min": -0.06331456133057815,
+    "max": 0.06137137933024065
+  },
+  "provenance": [
+    {
+      "module": "WS3_overlap",
+      "key": "cross_elasticity_CART_vs_1P",
+      "value": 0.06315580408546792,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "modeled",
+      "source": "computed here",
+      "url": "",
+      "note": "from WS2 logit"
+    },
+    {
+      "module": "WS3_overlap",
+      "key": "cross_elasticity_CART_vs_instore",
+      "value": 0.4948535732256017,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "modeled",
+      "source": "computed here",
+      "url": "",
+      "note": "from WS2 logit"
+    },
+    {
+      "module": "WS3_overlap",
+      "key": "income_overlap_CART_WMT",
+      "value": 0.875,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "proxy",
+      "source": "demographic skew proxy",
+      "url": "",
+      "note": "Bhattacharyya overlap of proxy income distributions; lower = more separable"
+    },
+    {
+      "module": "WS3_overlap",
+      "key": "income_overlap_CART_PRIME",
+      "value": 0.989,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "proxy",
+      "source": "demographic skew proxy",
+      "url": "",
+      "note": ""
+    },
+    {
+      "module": "WS3_overlap",
+      "key": "household_share_of_wallet_overlap",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "unavailable",
+      "source": "needs consumer panel (Numerator/Circana/YipitData)",
+      "url": "",
+      "note": ""
+    },
+    {
+      "module": "WS3_overlap",
+      "key": "geo_corr_CARTpen_vs_WMTdensity",
+      "value": -0.398,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "modeled",
+      "source": "computed here",
+      "url": "",
+      "note": "PROXY DMA panel; negative = CART strength avoids Walmart strongholds (separable). NOT a real spatial regression \u2014 real DMA penetration data is unavailable."
+    },
+    {
+      "module": "WS3_overlap",
+      "key": "separability_score_0to1",
+      "value": 0.466,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "modeled",
+      "source": "computed here",
+      "url": "",
+      "note": "composite of cross-elasticity, demographic overlap, geo correlation; higher=more separable"
+    }
+  ]
+}

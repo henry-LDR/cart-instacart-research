@@ -1,0 +1,404 @@
+{
+  "as_of": "2026-07-12",
+  "fred": {
+    "consumer_sentiment": {
+      "series_id": "UMCSENT",
+      "ok": true,
+      "n": 673,
+      "last": "2026-05-01",
+      "tier": "benchmark"
+    },
+    "unemployment": {
+      "series_id": "UNRATE",
+      "ok": true,
+      "n": 941,
+      "last": "2026-06-01",
+      "tier": "benchmark"
+    },
+    "cpi_all": {
+      "series_id": "CPIAUCSL",
+      "ok": true,
+      "n": 952,
+      "last": "2026-05-01",
+      "tier": "benchmark"
+    },
+    "cpi_food_at_home": {
+      "series_id": "CUSR0000SAF11",
+      "ok": true,
+      "n": 892,
+      "last": "2026-05-01",
+      "tier": "benchmark"
+    },
+    "real_pce": {
+      "series_id": "PCEC96",
+      "ok": true,
+      "n": 233,
+      "last": "2026-05-01",
+      "tier": "benchmark"
+    },
+    "real_disp_income": {
+      "series_id": "DSPIC96",
+      "ok": true,
+      "n": 809,
+      "last": "2026-05-01",
+      "tier": "benchmark"
+    },
+    "retail_food_services_sales": {
+      "series_id": "RSAFS",
+      "ok": true,
+      "n": 413,
+      "last": "2026-05-01",
+      "tier": "benchmark"
+    },
+    "cocoa_price": {
+      "series_id": "PCOCOUSDM",
+      "ok": true,
+      "n": 413,
+      "last": "2026-05-01",
+      "tier": "benchmark"
+    },
+    "coffee_price": {
+      "series_id": "PCOFFOTMUSDM",
+      "ok": true,
+      "n": 413,
+      "last": "2026-05-01",
+      "tier": "benchmark"
+    },
+    "sugar_price": {
+      "series_id": "PSUGAISAUSDM",
+      "ok": true,
+      "n": 413,
+      "last": "2026-05-01",
+      "tier": "benchmark"
+    }
+  },
+  "companies": {
+    "CART": {
+      "quarterly_revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "quarterly_revenue_n": 11,
+      "quarterly_revenue_last": [
+        "2026-03-31",
+        1019000000
+      ],
+      "ad_revenue_tagged_flat": null,
+      "ad_revenue_n": 0
+    },
+    "DASH": {
+      "quarterly_revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "quarterly_revenue_n": 19,
+      "quarterly_revenue_last": [
+        "2026-03-31",
+        4036000000
+      ],
+      "ad_revenue_tagged_flat": null,
+      "ad_revenue_n": 0
+    },
+    "UBER": {
+      "quarterly_revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "quarterly_revenue_n": 4,
+      "quarterly_revenue_last": [
+        "2019-06-30",
+        3166000000
+      ],
+      "ad_revenue_tagged_flat": null,
+      "ad_revenue_n": 0
+    },
+    "ETSY": {
+      "quarterly_revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "quarterly_revenue_n": 27,
+      "quarterly_revenue_last": [
+        "2026-03-31",
+        631277000
+      ],
+      "ad_revenue_tagged_flat": null,
+      "ad_revenue_n": 0
+    },
+    "EBAY": {
+      "quarterly_revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "quarterly_revenue_n": 33,
+      "quarterly_revenue_last": [
+        "2026-03-31",
+        3089000000
+      ],
+      "ad_revenue_tagged_flat": null,
+      "ad_revenue_n": 0
+    },
+    "MELI": {
+      "quarterly_revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "quarterly_revenue_n": 34,
+      "quarterly_revenue_last": [
+        "2026-03-31",
+        6065000000
+      ],
+      "ad_revenue_tagged_flat": null,
+      "ad_revenue_n": 0
+    },
+    "AMZN": {
+      "quarterly_revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "quarterly_revenue_n": 32,
+      "quarterly_revenue_last": [
+        "2026-03-31",
+        181519000000
+      ],
+      "ad_revenue_tagged_flat": null,
+      "ad_revenue_n": 0
+    },
+    "WMT": {
+      "quarterly_revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "quarterly_revenue_n": 31,
+      "quarterly_revenue_last": [
+        "2026-04-30",
+        175684000000
+      ],
+      "ad_revenue_tagged_flat": null,
+      "ad_revenue_n": 0
+    },
+    "PINS": {
+      "quarterly_revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "quarterly_revenue_n": 25,
+      "quarterly_revenue_last": [
+        "2026-03-31",
+        1007514000
+      ],
+      "ad_revenue_tagged_flat": null,
+      "ad_revenue_n": 0
+    },
+    "SNAP": {
+      "quarterly_revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "quarterly_revenue_n": 28,
+      "quarterly_revenue_last": [
+        "2026-03-31",
+        1528791000
+      ],
+      "ad_revenue_tagged_flat": "AdvertisingRevenue",
+      "ad_revenue_n": 2
+    },
+    "ROKU": {
+      "quarterly_revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "quarterly_revenue_n": 32,
+      "quarterly_revenue_last": [
+        "2026-03-31",
+        1248879000
+      ],
+      "ad_revenue_tagged_flat": null,
+      "ad_revenue_n": 0
+    },
+    "PG": {
+      "cpg_ad_expense_concept": "AdvertisingExpense",
+      "cpg_ad_expense_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "MDLZ": {
+      "cpg_ad_expense_concept": "AdvertisingExpense",
+      "cpg_ad_expense_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "PEP": {
+      "cpg_ad_expense_concept": "AdvertisingExpense",
+      "cpg_ad_expense_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "KO": {
+      "cpg_ad_expense_concept": "AdvertisingExpense",
+      "cpg_ad_expense_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "GIS": {
+      "cpg_ad_expense_concept": "MarketingAndAdvertisingExpense",
+      "cpg_ad_expense_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "KHC": {
+      "cpg_ad_expense_concept": "AdvertisingExpense",
+      "cpg_ad_expense_years": [
+        2012,
+        2013,
+        2014,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "CL": {
+      "cpg_ad_expense_concept": "AdvertisingExpense",
+      "cpg_ad_expense_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "KMB": {
+      "cpg_ad_expense_concept": "AdvertisingExpense",
+      "cpg_ad_expense_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "CLX": {
+      "cpg_ad_expense_concept": "AdvertisingExpense",
+      "cpg_ad_expense_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "CHD": {
+      "cpg_ad_expense_concept": "MarketingAndAdvertisingExpense",
+      "cpg_ad_expense_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "CAG": {
+      "cpg_ad_expense_concept": "MarketingAndAdvertisingExpense",
+      "cpg_ad_expense_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "KVUE": {
+      "cpg_ad_expense_concept": "AdvertisingExpense",
+      "cpg_ad_expense_years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  }
+}

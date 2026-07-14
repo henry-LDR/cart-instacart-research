@@ -1,0 +1,1106 @@
+{
+  "UBER": {
+    "quarters": [
+      {
+        "period": "2022Q4",
+        "gmv_musd": 14315,
+        "orders_m": null,
+        "ad_revenue_musd": 500,
+        "advertiser_count": 315000,
+        "aov_usd": null,
+        "take_rate_pct": 20.5
+      },
+      {
+        "period": "2023Q1",
+        "gmv_musd": 15026,
+        "orders_m": null,
+        "ad_revenue_musd": null,
+        "advertiser_count": 345000,
+        "aov_usd": null,
+        "take_rate_pct": 20.6
+      },
+      {
+        "period": "2023Q2",
+        "gmv_musd": 15595,
+        "orders_m": null,
+        "ad_revenue_musd": 650,
+        "advertiser_count": 400000,
+        "aov_usd": null,
+        "take_rate_pct": 19.6
+      },
+      {
+        "period": "2023Q3",
+        "gmv_musd": 16094,
+        "orders_m": null,
+        "ad_revenue_musd": null,
+        "advertiser_count": 445000,
+        "aov_usd": null,
+        "take_rate_pct": 18.2
+      },
+      {
+        "period": "2023Q4",
+        "gmv_musd": 17011,
+        "orders_m": null,
+        "ad_revenue_musd": null,
+        "advertiser_count": 550000,
+        "aov_usd": null,
+        "take_rate_pct": 18.3
+      },
+      {
+        "period": "2024Q1",
+        "gmv_musd": 17699,
+        "orders_m": null,
+        "ad_revenue_musd": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": 18.2
+      },
+      {
+        "period": "2024Q2",
+        "gmv_musd": 18126,
+        "orders_m": null,
+        "ad_revenue_musd": 1000,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": 18.2
+      },
+      {
+        "period": "2024Q3",
+        "gmv_musd": 18663,
+        "orders_m": null,
+        "ad_revenue_musd": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": 18.6
+      },
+      {
+        "period": "2024Q4",
+        "gmv_musd": 20126,
+        "orders_m": null,
+        "ad_revenue_musd": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": 18.7
+      },
+      {
+        "period": "2025Q1",
+        "gmv_musd": 20377,
+        "orders_m": null,
+        "ad_revenue_musd": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": 18.5
+      },
+      {
+        "period": "2025Q2",
+        "gmv_musd": 21734,
+        "orders_m": null,
+        "ad_revenue_musd": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": 18.9
+      },
+      {
+        "period": "2025Q3",
+        "gmv_musd": 23322,
+        "orders_m": null,
+        "ad_revenue_musd": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": 19.2
+      },
+      {
+        "period": "2025Q4",
+        "gmv_musd": 25431,
+        "orders_m": null,
+        "ad_revenue_musd": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": 19.2
+      },
+      {
+        "period": "2026Q1",
+        "gmv_musd": 25992,
+        "orders_m": null,
+        "ad_revenue_musd": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": 19.5
+      }
+    ],
+    "coverage_summary": "Source basis: Uber's own IR quarterly earnings press releases (Exhibit 99.1 equivalents, hosted on s23.q4cdn.com; older two also on SEC EDGAR as 8-K exhibits). Uber reports in USD, so no currency conversion. Panel covers all 14 calendar quarters 2022Q4\u20132026Q1 (2026Q1, reported May 6 2026, is the latest available as of 2026-07; Q2 2026 not yet reported).\n\ngmv_musd = DELIVERY segment Gross Bookings ($M), current-period value taken from the \"Gross Bookings:\" segment table in each release. DISCLOSED for all 14 quarters. Each current-period figure was cross-verified against the prior-year-comparative column in the following year's release (e.g., 2022Q4 current 14,315 = 2023Q4 prior-year 14,315; 2024Q4 current 20,126 = 2025Q4 prior-year 20,126) \u2014 all matched.\n\norders_m (Delivery trips): UNAVAILABLE every quarter. Uber discloses only a single combined \"Trips\" figure (completed Mobility rides + Delivery orders together) and never breaks out Delivery-only trips/orders. For context only, total combined Trips (millions) ran 2,104 (2022Q4) rising to 3,643 (2026Q1); these are NOT Delivery orders and are left out of orders_m to avoid mislabeling. Left null.\n\nad_revenue_musd: quantified only where Uber stated an advertising revenue RUN-RATE (annualized, not quarterly ad revenue): 2022Q4 \">$500 million\", 2023Q2 \">$650 million\", 2024Q2 \">$1 billion\". All other quarters discuss advertising qualitatively but give no dollar figure -> null. Uber has never disclosed a quarterly advertising revenue line item.\n\nadvertiser_count: populated with Uber's disclosed \"active advertising merchants during the quarter\" (floor \"exceeded\" values): 2022Q4 >315K, 2023Q1 >345K, 2023Q2 >400K, 2023Q3 >445K, 2023Q4 >550K. Uber stopped disclosing this count after 2023Q4 -> null from 2024Q1 on.\n\ntake_rate_pct: PROXY, computed = disclosed Delivery segment Revenue / disclosed Delivery Gross Bookings x100 (both from the same press-release segment tables). Caveat: 2023-era Delivery revenue carries footnotes (business-model/UK reclassification changes) that reduce cross-period comparability of the ratio around the 2022->2023 boundary.\n\naov_usd: UNAVAILABLE \u2014 cannot be derived because Delivery-only order counts are not disclosed. Left null all quarters.",
+    "currency": "USD",
+    "gaps": [
+      "orders_m (Delivery trips) UNAVAILABLE for all 14 quarters: Uber reports only a single combined Trips figure (Mobility rides + Delivery orders together) and never breaks out Delivery-only trips/orders. Left null to avoid mislabeling combined trips as Delivery orders.",
+      "ad_revenue_musd is null for 11 of 14 quarters: Uber never discloses a quarterly advertising revenue line item. Only three point-in-time ANNUALIZED run-rates were quantified (2022Q4 >$500M, 2023Q2 >$650M, 2024Q2 >$1B); these are run-rates, not quarterly ad revenue.",
+      "advertiser_count only available 2022Q4-2023Q4 (disclosed as 'active advertising merchants... exceeded NNNK', i.e. floor values); Uber discontinued this metric from 2024Q1 onward -> null thereafter.",
+      "aov_usd UNAVAILABLE all quarters: cannot be derived because Delivery-only order counts are not disclosed.",
+      "take_rate_pct is a computed PROXY (Delivery Revenue / Delivery Gross Bookings), not a disclosed metric. Comparability is reduced across the 2022->2023 boundary because 2023-era Delivery revenue carries footnotes for business-model / UK reclassification changes that shift the revenue-to-bookings ratio (2022Q4-2023Q1 ~20.5%, dropping to ~18.2% from 2023Q3).",
+      "gmv_musd is DELIVERY segment Gross Bookings only, as specified. Total company Gross Bookings (Mobility+Delivery+Freight) rose from $30,749M in 2022Q4 to $53,720M in 2026Q1 but is not the requested metric.",
+      "Advertising run-rate values are reported 'as-is' (>=), i.e. Uber said 'exceeded' each figure, so true values are marginally higher than the recorded 500/650/1000."
+    ]
+  },
+  "EBAY": {
+    "quarters": [
+      {
+        "period": "2022Q4",
+        "gmv_musd": 18227,
+        "ad_revenue_musd": 276,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q1",
+        "gmv_musd": 18410,
+        "ad_revenue_musd": 285,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q2",
+        "gmv_musd": 18214,
+        "ad_revenue_musd": 341,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q3",
+        "gmv_musd": 17991,
+        "ad_revenue_musd": 345,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q4",
+        "gmv_musd": 18591,
+        "ad_revenue_musd": 368,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q1",
+        "gmv_musd": 18623,
+        "ad_revenue_musd": 370,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q2",
+        "gmv_musd": 18418,
+        "ad_revenue_musd": null,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q3",
+        "gmv_musd": 18306,
+        "ad_revenue_musd": 396,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q4",
+        "gmv_musd": 19320,
+        "ad_revenue_musd": 434,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q1",
+        "gmv_musd": 18753,
+        "ad_revenue_musd": 418,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q2",
+        "gmv_musd": 19514,
+        "ad_revenue_musd": 455,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q3",
+        "gmv_musd": 20105,
+        "ad_revenue_musd": 496,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q4",
+        "gmv_musd": 21237,
+        "ad_revenue_musd": 517,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2026Q1",
+        "gmv_musd": 22197,
+        "ad_revenue_musd": 555,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      }
+    ],
+    "coverage_summary": "Source basis: SEC EDGAR 8-K Exhibit 99.1 earnings press releases (CIK 0001065088) for all 14 quarters 2022Q4-2026Q1 were located and used as primary IR sources. eBay does NOT publish separate shareholder letters or earnings slide decks for these quarters; the Exhibit 99.1 press release is the primary earnings document (it contains a 'Business & Financial Metrics' table plus narrative 'Business Highlights'/'Other Selected Financial and Operational Results'). All figures are as-reported USD, current-period (not prior-year comparative), in $M. GMV (gmv_musd = eBay 'Gross Merchandise Volume (GMV)'): DISCLOSED all 14 quarters as an exact $M figure in the metrics table (narrative rounds to $0.1B); adjacent-quarter columns cross-validate every value. First-party advertising revenue (ad_revenue_musd = eBay 'first-party advertising products'/'first-party advertising products on the eBay platform delivered $X million'): DISCLOSED 13 of 14 quarters. The ONLY exception is 2024Q2 (quarter ended 6/30/2024): its press release contains no advertising disclosure whatsoever (verified: the word 'advertising' does not appear in Exhibit 99.1), so it is left null; management reportedly cited ~$384M (+12% FX-neutral) on the Q2 2024 earnings call, but that is not a written IR source and is not used as a datapoint. NOT extractable for any quarter (eBay does not disclose): orders/trips (orders_m), average order value (aov_usd), advertiser_count, and a marketplace take_rate_pct (eBay discloses only total-advertising-revenue-as-%-of-GMV, ~2.4-2.6%, which is an ad take rate, not a transaction take rate). eBay reports 'active buyers' rather than orders. All optional metrics are null.",
+    "currency": "USD",
+    "gaps": [
+      "2024Q2 first-party advertising revenue: left null. The Q2 2024 Exhibit 99.1 press release is the only one of 14 quarters that contains no advertising disclosure at all (verified: the string 'advertising' does not appear). Management indicated ~$384M (+12% FX-neutral) on the Q2 2024 earnings call, but that is not a primary written IR source, so per the no-fabrication rule it is not entered as a datapoint.",
+      "orders_m: null for all quarters \u2014 eBay does not disclose order/transaction/trip counts. It reports GMV and 'active buyers' instead.",
+      "aov_usd: null for all quarters \u2014 eBay does not disclose average order value.",
+      "advertiser_count: null for all quarters \u2014 eBay does not disclose the number of advertisers.",
+      "take_rate_pct: null for all quarters \u2014 eBay does not disclose a marketplace/transaction take rate. It discloses only total-advertising-revenue-as-%-of-GMV (~2.4-2.6%; e.g., 2.6% in 2026Q1), which is an advertising take rate, not a transaction take rate. A transaction take rate could be computed as net transaction revenue / GMV but would be a proxy, so it is not populated.",
+      "Currency/basis: all values are as-reported USD, current-period (not prior-year comparative). eBay also reports FX-Neutral growth rates; those growth rates are not used as datapoints. No currency conversion was needed (eBay reports in USD)."
+    ]
+  },
+  "MELI": {
+    "quarters": [
+      {
+        "period": "2022Q4",
+        "gmv_musd": 9615,
+        "ad_revenue_musd": 135,
+        "orders_m": 321,
+        "aov_usd": 29.95,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q1",
+        "gmv_musd": 9434,
+        "ad_revenue_musd": 132,
+        "orders_m": 309,
+        "aov_usd": 30.53,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q2",
+        "gmv_musd": 10506,
+        "ad_revenue_musd": 168,
+        "orders_m": 325,
+        "aov_usd": 32.33,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q3",
+        "gmv_musd": 11360,
+        "ad_revenue_musd": 193,
+        "orders_m": 357,
+        "aov_usd": 31.82,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q4",
+        "gmv_musd": 13450,
+        "ad_revenue_musd": null,
+        "orders_m": 413,
+        "aov_usd": 32.57,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q1",
+        "gmv_musd": 11365,
+        "ad_revenue_musd": 216,
+        "orders_m": 385,
+        "aov_usd": 29.52,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q2",
+        "gmv_musd": 12647,
+        "ad_revenue_musd": 253,
+        "orders_m": 421,
+        "aov_usd": 30.04,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q3",
+        "gmv_musd": 12907,
+        "ad_revenue_musd": 258,
+        "orders_m": 456,
+        "aov_usd": 28.3,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q4",
+        "gmv_musd": 14548,
+        "ad_revenue_musd": 306,
+        "orders_m": 525,
+        "aov_usd": 27.71,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q1",
+        "gmv_musd": 13330,
+        "ad_revenue_musd": null,
+        "orders_m": 492,
+        "aov_usd": 27.09,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q2",
+        "gmv_musd": 15258,
+        "ad_revenue_musd": null,
+        "orders_m": 550,
+        "aov_usd": 27.74,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q3",
+        "gmv_musd": 16543,
+        "ad_revenue_musd": null,
+        "orders_m": 635,
+        "aov_usd": 26.05,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q4",
+        "gmv_musd": 19906,
+        "ad_revenue_musd": null,
+        "orders_m": 752,
+        "aov_usd": 26.47,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      },
+      {
+        "period": "2026Q1",
+        "gmv_musd": 18951,
+        "ad_revenue_musd": null,
+        "orders_m": 722,
+        "aov_usd": 26.25,
+        "take_rate_pct": null,
+        "advertiser_count": null
+      }
+    ],
+    "coverage_summary": "IR artifacts: For all 14 quarters (2022Q4\u20132026Q1) MercadoLibre's quarterly earnings press release / \"Letter to Shareholders\" is filed as SEC 8-K Exhibit 99.1 (data.sec.gov CIK 0001099590); earnings presentation decks and 10-Q/10-K also exist. I sourced every figure from the 8-K Ex-99.1 letters (authoritative). MELI reports in USD, so no FX conversion needed. EXTRACTABLE: (1) gmv_musd \u2014 DISCLOSED every quarter (exact $M in each letter's KPI table, cross-checked vs the headline $B figure); the tables show current quarter alongside prior-year quarter + YTD columns, and I took the current-quarter column each time. (2) orders_m \u2014 MELI does NOT report order/transaction count; it reports \"number of successful items sold\" (M), which I use as a PROXY for orders (an order can contain several items, so true order count is lower). Disclosed every quarter. (3) aov_usd \u2014 PROXY computed as GMV \u00f7 items sold = average selling price per item (NOT average order value); not disclosed by MELI. (4) ad_revenue_musd \u2014 NOT disclosed in absolute dollars. MELI disclosed advertising \"revenue as a percentage of GMV\" through Q4'24 (1.4%\u21922.1%); I compute a PROXY = disclosed %-of-GMV \u00d7 disclosed GMV for 2022Q4, 2023Q1, 2023Q2, 2023Q3, 2024Q1, 2024Q2, 2024Q3, 2024Q4. Null for 2023Q4 (letter gave only \"growth above 70% FX-neutral\", no % of GMV) and for 2025Q1\u20132026Q1 (MELI stopped giving % of GMV and disclosed only YoY growth rates). (5) take_rate_pct \u2014 NOT cleanly derivable: MELI's commerce revenue blends marketplace commissions with first-party (1P) product sales, so left null. (6) advertiser_count \u2014 not disclosed per quarter (only qualitative: ~50,000 NEW advertisers added in FY2023); left null.",
+    "currency": "USD",
+    "gaps": [
+      "Advertising revenue is NEVER disclosed in absolute USD. MELI disclosed ad 'revenue as a percentage of GMV' only through Q4'24 (Q4'22 1.4%, Q1'23 1.4%, Q2'23 1.6%, Q3'23 ~1.7%, Q1'24 1.9%, Q2'24 2.0%, Q3'24 2.0%, Q4'24 2.1%). ad_revenue_musd for those quarters is a PROXY = %-of-GMV x GMV (rounding of the 1-decimal % introduces ~+/-5% error; Q3'23 used 1.7% though letter says 'almost 1.7%', so slightly high).",
+      "2023Q4 ad_revenue is null: the Q4'23 letter gave only 'growth remained above 70% on an FX-neutral basis for the seventh successive quarter' with no %-of-GMV, so no proxy could be computed.",
+      "2025Q1\u20132026Q1 ad_revenue is null: MELI stopped disclosing ad revenue as % of GMV after Q4'24 and reported only YoY growth. Disclosed growth rates (USD unless noted): Q1'25 +50% FX-neutral; Q2'25 +38% YoY (+59% FX-neutral); Q3'25 +56% USD (+63% FX-neutral); Q4'25 +70% USD (+67% FX-neutral); Q1'26 +73% USD (+63% FX-neutral).",
+      "orders_m is MELI's 'number of successful items sold' (millions), used as a PROXY for orders. MELI does not disclose an order/transaction count; because an order can contain multiple items, the true order count is lower than the items figure.",
+      "aov_usd is a PROXY computed as GMV \u00f7 items sold = average selling price PER ITEM, not average order value. MELI does not disclose AOV.",
+      "take_rate_pct left null: MELI reports commerce revenue but it blends marketplace commissions/services with first-party (1P) product-sales revenue, so a clean marketplace take rate is not derivable from disclosures.",
+      "advertiser_count left null every quarter: not disclosed. Only qualitative datapoint is 'almost 50,000 new advertisers' added during FY2023 (a full-year net-add figure, not a total or a quarterly count).",
+      "All GMV values are as-reported in USD (MELI's reporting currency), taken from the current-quarter column of each letter's KPI table (which also shows prior-year quarter and YTD columns); no prior-year comparatives were used."
+    ]
+  },
+  "ETSY": {
+    "quarters": [
+      {
+        "period": "2022Q4",
+        "gmv_musd": 4033.8,
+        "ad_revenue_musd": 207.1,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 20
+      },
+      {
+        "period": "2023Q1",
+        "gmv_musd": 3101.4,
+        "ad_revenue_musd": 173.4,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 20.7
+      },
+      {
+        "period": "2023Q2",
+        "gmv_musd": 3012.5,
+        "ad_revenue_musd": 175.9,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 20.9
+      },
+      {
+        "period": "2023Q3",
+        "gmv_musd": 3039.9,
+        "ad_revenue_musd": 175.4,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 20.9
+      },
+      {
+        "period": "2023Q4",
+        "gmv_musd": 4007.4,
+        "ad_revenue_musd": 226.5,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 21
+      },
+      {
+        "period": "2024Q1",
+        "gmv_musd": 2986.5,
+        "ad_revenue_musd": 179,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 21.6
+      },
+      {
+        "period": "2024Q2",
+        "gmv_musd": 2949.3,
+        "ad_revenue_musd": 177.4,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 22
+      },
+      {
+        "period": "2024Q3",
+        "gmv_musd": 2915.3,
+        "ad_revenue_musd": 186.3,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 22.7
+      },
+      {
+        "period": "2024Q4",
+        "gmv_musd": 3735.9,
+        "ad_revenue_musd": 244.9,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 22.8
+      },
+      {
+        "period": "2025Q1",
+        "gmv_musd": 2793.3,
+        "ad_revenue_musd": 192.7,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 23.3
+      },
+      {
+        "period": "2025Q2",
+        "gmv_musd": 2806.2,
+        "ad_revenue_musd": 204.5,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 24
+      },
+      {
+        "period": "2025Q3",
+        "gmv_musd": 2724.7,
+        "ad_revenue_musd": 210,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 24.9
+      },
+      {
+        "period": "2025Q4",
+        "gmv_musd": 3592.7,
+        "ad_revenue_musd": 269.2,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 24.5
+      },
+      {
+        "period": "2026Q1",
+        "gmv_musd": 2460.2,
+        "ad_revenue_musd": 198.5,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "orders_m": null,
+        "take_rate_pct": 25.7
+      }
+    ],
+    "coverage_summary": "Sources are all IR/SEC primary: Etsy 8-K earnings press releases (Exhibit 99.1) for 2022Q4-2025Q4, the Q1 2026 Shareholder Letter (8-K Ex-99.1), plus 10-Q/10-K, all on sec.gov EDGAR (CIK 1370637). Etsy reports in USD. EXTRACTABLE every quarter: consolidated GMS ($M), total Revenue, Marketplace revenue, Services revenue, and Revenue take rate. NOT DISCLOSED by Etsy in any period: advertiser_count, order/transaction count (orders_m), and AOV (aov_usd) -> all left null. AD REVENUE IS NOT SEPARABLE: Etsy's revenue disaggregation is only Marketplace vs Services; on-site \"Etsy Ads\" sits inside Services revenue (alongside shipping-label services and Etsy Plus subscriptions), so ad_revenue_musd = total Services revenue (flagged proxy). Note the manifest parenthetical is wrong for Etsy: Etsy Payments fees and Offsite Ads fees are in MARKETPLACE revenue, not Services. Take rate is explicitly stated in press-release highlights/summary tables for 2023Q1 onward (and computed = revenue/GMS for 2022Q4, which was not stated). IMPORTANT BASIS DISCONTINUITY: GMS/revenue/Services/take-rate for 2022Q4-2025Q4 are CONSOLIDATED (Etsy marketplace + Reverb + Depop, + Elo7 until mid-2023); for 2026Q1 they are CONTINUING OPERATIONS = Etsy marketplace ONLY (Depop reclassified to discontinued operations effective Q1 2026 ahead of the $1.2B sale to eBay; Reverb was sold June 2, 2025). So 2026Q1 is not directly comparable to prior consolidated rows. This IS the decoupling case: consolidated/Etsy GMS fell for two-plus years while Services (ads) revenue and take rate rose every quarter (\"revenue growth primarily driven by...on-site ads\"; \"take rate expansion was led by Etsy Ads\").",
+    "currency": "USD",
+    "gaps": [
+      "ad_revenue_musd is NOT true ad revenue: Etsy discloses revenue only as Marketplace vs Services. On-site 'Etsy Ads' is embedded within Services revenue together with shipping-label services and Etsy Plus/subscriptions and is never broken out, so every ad_revenue_musd value is total Services revenue used as a proxy (tier=proxy).",
+      "Manifest parenthetical is incorrect for Etsy: Etsy Payments fees and Offsite Ads fees are reported in MARKETPLACE revenue, not Services. Services = on-site Ads + shipping labels + subscriptions.",
+      "advertiser_count: not disclosed by Etsy in any period -> null all quarters.",
+      "orders_m: Etsy does not report number of orders/transactions -> null all quarters.",
+      "aov_usd: Etsy does not report AOV or an order count -> null all quarters. The closest disclosed metric is TTM 'GMS per active buyer' ($121 at 2025Q4), which is a per-buyer (not per-order) figure and is reported irregularly.",
+      "BASIS DISCONTINUITY at 2026Q1: gmv/ad(Services)/take-rate for 2022Q4-2025Q4 are CONSOLIDATED (Etsy marketplace + Reverb + Depop, + Elo7 until its 2023 sale); 2026Q1 figures are CONTINUING OPERATIONS = Etsy marketplace only because Depop was reclassified to discontinued operations in Q1 2026 (pending $1.2B sale to eBay, expected close 2026Q2) and Reverb was sold June 2, 2025. The 2026Q1 row is therefore not comparable to earlier consolidated rows.",
+      "Reverb divestiture (closed June 2, 2025) affects 2025 as-reported YoY comparisons; 2025Q3 and 2025Q4 consolidated GMS = Etsy + Depop only (no Reverb), while 2025Q1/Q2 still include partial Reverb.",
+      "2022Q4 take rate (20.0%) was not stated in that press release; it is computed as revenue/GMS (807,241/4,033,782). All other take rates are explicitly disclosed.",
+      "If a strictly comparable single GMS series is needed, use Etsy-marketplace-standalone GMS (disclosed in highlights/segment footnotes, e.g. 2022Q4 ~$3.7B, 2025Q4 $3,292.9M, 2026Q1 $2,460.2M) instead of the consolidated headline reported here."
+    ]
+  },
+  "WMT": {
+    "quarters": [
+      {
+        "period": "2022Q4",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      },
+      {
+        "period": "2023Q1",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      },
+      {
+        "period": "2023Q2",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      },
+      {
+        "period": "2023Q3",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      },
+      {
+        "period": "2023Q4",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      },
+      {
+        "period": "2024Q1",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      },
+      {
+        "period": "2024Q2",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      },
+      {
+        "period": "2024Q3",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      },
+      {
+        "period": "2024Q4",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      },
+      {
+        "period": "2025Q1",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      },
+      {
+        "period": "2025Q2",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      },
+      {
+        "period": "2025Q3",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      },
+      {
+        "period": "2025Q4",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      },
+      {
+        "period": "2026Q1",
+        "ad_revenue_musd": null,
+        "gmv_musd": null,
+        "orders_m": null,
+        "advertiser_count": null,
+        "aov_usd": null,
+        "take_rate_pct": null
+      }
+    ],
+    "coverage_summary": "IR artifacts: Walmart posts a full earnings press release (also filed as SEC 8-K Item 2.02 Exhibit 99.1), an earnings presentation deck, plus 10-K/10-Q for every quarter in scope; all figures below are from the 8-K/press-release exhibits on sec.gov. FISCAL OFFSET: Walmart's fiscal year ends Jan 31. Mapping used: fiscal Q4 (ends ~Jan 31) -> prior calendar Q4; fiscal Q1 (ends ~Apr) -> calendar Q1; Q2 (ends ~Jul) -> Q2; Q3 (ends ~Oct) -> Q3. So CY2022Q4=FY23Q4 ... CY2025Q4=FY26Q4, CY2026Q1=FY27Q1 (ended ~May 1, 2026; reported May 21, 2026). EXTRACTABLE METRICS: Walmart discloses advertising as YoY GROWTH % every quarter -- both (a) global advertising business and (b) Walmart Connect (U.S.), and from 2025Q1 the global figure includes the Vizio acquisition while Walmart Connect U.S. is given ex-Vizio. It discloses ABSOLUTE advertising dollars ONLY annually: FY23 $2.7B (~30%), FY24 $3.4B (~28%), FY25 $4.4B (27%), FY26 nearly $6.4B (46%, incl. Vizio). It discloses global and Walmart-U.S. eCommerce as YoY GROWTH % every quarter, and an absolute global eCommerce figure only annually (surpassed $100B in FY24). NOT DISCLOSED / NULL: no quarterly absolute advertising $ (ad_revenue_musd), no US e-commerce GMV/net-sales dollars (gmv_musd) -- only growth % and \"eCommerce contribution to comp\" in bps; no order/trip counts (orders_m); no advertiser counts (only qualitative, e.g. \"~50% growth in marketplace seller advertiser counts\"); no AOV (only \"average ticket\" comp %); no advertising take rate. Consequently every quarterly numeric cell is null and the disclosed growth %s and annual $ anchors are carried in provenance. Currency: USD (Walmart reports in USD; no conversion needed).",
+    "currency": "USD",
+    "gaps": [
+      "ad_revenue_musd is NULL for every quarter: Walmart never discloses advertising revenue in absolute dollars quarterly. It gives only YoY growth % per quarter (global advertising business, and Walmart Connect U.S. separately). Absolute advertising dollars are disclosed only for the full fiscal year: FY23 $2.7B (~30%), FY24 $3.4B (~28%), FY25 $4.4B (27%), FY26 ~$6.4B (46%, incl. Vizio) -- see provenance.",
+      "From FY26Q1 (CY2025Q1) onward the reported 'global advertising' growth % includes the acquired Vizio business (acq. closed Dec 2024), so 2025Q1-2026Q1 global figures are not organically comparable to prior years; Walmart Connect U.S. is reported ex-Vizio for those quarters (31%/31%/33%/41%/44%).",
+      "gmv_musd is NULL for every quarter: Walmart does not disclose U.S. e-commerce GMV or e-commerce net sales in dollars. Quarterly disclosure is limited to eCommerce YoY growth % (global and Walmart U.S.) and 'eCommerce contribution to comp' in basis points. The only absolute e-commerce dollar figure disclosed is annual/global: 'surpassing $100 billion for the year' in FY24.",
+      "orders_m is NULL: Walmart does not report order or trip counts in millions; it reports transaction growth % and comp-sales components (transactions %, average ticket %).",
+      "advertiser_count is NULL: no absolute advertiser count is disclosed. Only qualitative/growth commentary appears, e.g. 2024Q4 'Walmart Connect advertising sales increased 24% aided by 50% growth in marketplace seller advertiser counts' and 2022Q4/FY23 'Active advertisers on Member Access Platform (MAP) have grown more than 50% year-over-year' (Sam's Club).",
+      "aov_usd is NULL: Walmart discloses 'average ticket' as a YoY comp % by segment, not an absolute average order value in dollars.",
+      "take_rate_pct is NULL: Walmart does not report a marketplace/advertising take rate; the advertising business is 'recorded in either net sales or as a reduction to cost of sales, depending on the nature of the advertising arrangement,' with no denominator disclosed.",
+      "Quarterly global-eCommerce and U.S.-eCommerce growth %s are captured in provenance but cannot be placed in the numeric quarter cells because no absolute dollar figure is disclosed; they are retained as text quotes only.",
+      "Fiscal-vs-calendar timing: some fiscal periods are 14-week (e.g., FY24Q4 vs FY23Q4 lapped a 14-week base) and Flipkart's Big Billion Days (BBD) event shifts India advertising/eCommerce between fiscal Q3 and Q4, distorting some global YoY comparisons (noted explicitly in 2023Q3, 2023Q4, 2024Q4 releases)."
+    ]
+  },
+  "AMZN": {
+    "quarters": [
+      {
+        "period": "2022Q4",
+        "gmv_musd": 100870,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 11557,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q1",
+        "gmv_musd": 80916,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 9509,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q2",
+        "gmv_musd": 85298,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 10683,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q3",
+        "gmv_musd": 91609,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 12060,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q4",
+        "gmv_musd": 114102,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 14654,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q1",
+        "gmv_musd": 89266,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 11824,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q2",
+        "gmv_musd": 91593,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 12771,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q3",
+        "gmv_musd": 99275,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 14331,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q4",
+        "gmv_musd": 123041,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 17288,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q1",
+        "gmv_musd": 93919,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 13921,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q2",
+        "gmv_musd": 101833,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 15694,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q3",
+        "gmv_musd": 109893,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 17703,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q4",
+        "gmv_musd": 135804,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 21317,
+        "advertiser_count": null
+      },
+      {
+        "period": "2026Q1",
+        "gmv_musd": 105832,
+        "orders_m": null,
+        "aov_usd": null,
+        "take_rate_pct": null,
+        "ad_revenue_musd": 17243,
+        "advertiser_count": null
+      }
+    ],
+    "coverage_summary": "IR artifacts available and used: Amazon quarterly earnings press releases filed as 8-K Exhibit 99.1 on SEC EDGAR (sec.gov) exist for ALL 14 target quarters (2022Q4 filed 2023-02-02 through 2026Q1 filed 2026-04-29); each EX-99.1 contains a \"Supplemental Financial Information and Business Metrics\" section with a net-sales-by-product/service-group table stated \"(in millions)\". Amazon also files 10-Q/10-K with an identical \"Disaggregation of Revenue\" note, and publishes an annual shareholder letter (annual only, no quarterly operating metrics); Amazon does NOT publish an earnings slide deck. METRICS EXTRACTABLE: (1) ad_revenue_musd = \"Advertising services\" net sales -> DISCLOSED for all 14 quarters. (2) gmv_musd = PROXY only: Amazon does not report GMV/GMS; I sum two disclosed revenue lines, \"Online stores\" + \"Third-party seller services\" net sales, and tag the result {proxy}. Its two components are individually {disclosed}. NOT DISCLOSED (left null): orders_m (Amazon gives only unit-growth % , never absolute unit/order counts), aov_usd, take_rate_pct, advertiser_count. Cross-validation: each quarter's figure is the rightmost/current column of its own release and also appears as a prior-actual column in up to 5 subsequent releases' trailing 6-quarter tables; all overlaps reconcile exactly, so confidence is very high. Values are as-reported current-period figures, not prior-year comparatives.",
+    "currency": "USD",
+    "gaps": [
+      "gmv_musd is a PROXY, not disclosed: Amazon has never reported gross merchandise value / GMS. The figure shown = Online stores net sales + Third-party seller services net sales (both disclosed line items). It understates true marketplace GMV because 3P is reported net (commissions/fees only, not the full 3P merchandise value), and it includes Amazon's own 1P retail sales. Treat as a directional revenue-based proxy only.",
+      "orders_m is null for all quarters: Amazon does not disclose absolute order or unit counts. It discloses only paid-unit GROWTH percentages (e.g., Q1 2026 'unit growth in our Stores reached 15%'), which cannot be converted to an absolute order count without fabrication.",
+      "take_rate_pct is null: not computable from IR disclosure. Because Amazon reports 3P revenue net of the merchandise value (commissions/fees only) and never discloses 3P GMV, no take rate on marketplace GMV can be derived.",
+      "aov_usd is null: Amazon discloses neither order counts nor per-order value; average order value is not derivable from IR sources.",
+      "advertiser_count is null: Amazon does not disclose the number of advertisers; only 'Advertising services' revenue is reported.",
+      "Currency note: all figures are USD as originally reported (Amazon's reporting currency); no FX conversion applied.",
+      "Segment vs. product/service split note: the 3 categories used here (Online stores, Third-party seller services, Advertising services) are the product/service disaggregation, which cross-cuts Amazon's operating segments (North America, International, AWS); Advertising services revenue is not the same as any reportable segment."
+    ]
+  },
+  "DASH": {
+    "quarters": [
+      {
+        "period": "2022Q4",
+        "gmv_musd": 14446,
+        "orders_m": 467,
+        "aov_usd": 30.93,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 12.6,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q1",
+        "gmv_musd": 15913,
+        "orders_m": 512,
+        "aov_usd": 31.08,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 12.8,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q2",
+        "gmv_musd": 16468,
+        "orders_m": 532,
+        "aov_usd": 30.95,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 13,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q3",
+        "gmv_musd": 16751,
+        "orders_m": 543,
+        "aov_usd": 30.85,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 12.9,
+        "advertiser_count": null
+      },
+      {
+        "period": "2023Q4",
+        "gmv_musd": 17639,
+        "orders_m": 574,
+        "aov_usd": 30.73,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 13.1,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q1",
+        "gmv_musd": 19239,
+        "orders_m": 620,
+        "aov_usd": 31.03,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 13.1,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q2",
+        "gmv_musd": 19711,
+        "orders_m": 635,
+        "aov_usd": 31.04,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 13.3,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q3",
+        "gmv_musd": 20002,
+        "orders_m": 643,
+        "aov_usd": 31.11,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 13.5,
+        "advertiser_count": null
+      },
+      {
+        "period": "2024Q4",
+        "gmv_musd": 21279,
+        "orders_m": 685,
+        "aov_usd": 31.06,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 13.5,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q1",
+        "gmv_musd": 23076,
+        "orders_m": 732,
+        "aov_usd": 31.52,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 13.1,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q2",
+        "gmv_musd": 24244,
+        "orders_m": 761,
+        "aov_usd": 31.86,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 13.5,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q3",
+        "gmv_musd": 25015,
+        "orders_m": 776,
+        "aov_usd": 32.24,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 13.8,
+        "advertiser_count": null
+      },
+      {
+        "period": "2025Q4",
+        "gmv_musd": 29683,
+        "orders_m": 903,
+        "aov_usd": 32.87,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 13.3,
+        "advertiser_count": null
+      },
+      {
+        "period": "2026Q1",
+        "gmv_musd": 31604,
+        "orders_m": 933,
+        "aov_usd": 33.87,
+        "ad_revenue_musd": null,
+        "take_rate_pct": 12.8,
+        "advertiser_count": null
+      }
+    ],
+    "coverage_summary": "DoorDash (NASDAQ: DASH) reports in USD; consolidated Marketplace GOV/Total Orders include international operations (Wolt from 2022; Deliveroo consolidated from ~Oct 2025) translated to USD. IR artifacts exist for every quarter 2022Q4-2026Q1: each quarterly 8-K Ex-99.1 earnings press release (and, for most quarters, a shareholder letter) is filed on SEC EDGAR and posted on ir.doordash.com. gmv_musd (Marketplace GOV) and orders_m (Total Orders) are DISCLOSED and extracted EXACTLY (to the $M / whole-million) for all 14 quarters from the \"Key Business and Financial Metrics\" trailing-5-quarter tables in the IR press releases I read directly (Q4 2023, Q1 2025, and Q1 2026 releases collectively span the full range). aov_usd is DERIVED = gmv_musd / orders_m (orders are reported rounded to the nearest million, so AOV is precise to ~cents). take_rate_pct is populated with DoorDash's disclosed \"Net Revenue Margin\" (revenue expressed as a % of Marketplace GOV) \u2014 DoorDash's own take-rate metric, disclosed every quarter. ad_revenue_musd is UNAVAILABLE: DoorDash does NOT quantify advertising revenue as a line item in any quarterly filing (it is embedded in Revenue and referenced only qualitatively as a \"growing contribution\"; management has cited a >$1B ANNUALIZED run-rate milestone but never a quarterly $ figure) -> null every quarter. advertiser_count is not disclosed -> null every quarter. Caveat: Q4 2025 and 2026Q1 GOV/orders growth is inflated by the inorganic Deliveroo consolidation; DoorDash separately disclosed ex-Deliveroo growth (Q4 2025 orders +20% and Q1 2026 orders +16% / GOV +24%, vs. reported +32%/+37%).",
+    "currency": "USD",
+    "gaps": [
+      "ad_revenue_musd is null for ALL 14 quarters: DoorDash does not disclose advertising revenue as a discrete line item in any 8-K/10-Q/10-K/press release; it is embedded within total Revenue. Management references advertising only qualitatively ('growing contribution from advertising') and has cited a >$1B ANNUALIZED run-rate milestone (DoorDash + Wolt Ads) in shareholder-letter commentary, but never a quarterly dollar figure. Per the honesty rule, no quarterly ad revenue value is fabricated or interpolated.",
+      "advertiser_count is null for ALL quarters: DoorDash does not disclose the number of advertisers/merchants running ads.",
+      "take_rate_pct is populated with DoorDash's disclosed 'Net Revenue Margin' (total Revenue / Marketplace GOV), which is a blended platform take rate, NOT a restaurant/merchant commission rate; treat as DoorDash's own definition.",
+      "orders_m are reported rounded to the nearest whole million in DoorDash's metrics table (e.g., 467, 512); aov_usd is derived (GOV$M / orders M) and is therefore precise only to ~cents.",
+      "Comparability break from Q4 2025 onward: DoorDash consolidated the Deliveroo acquisition (~Oct 2025), inflating reported Marketplace GOV and Total Orders. Reported Q4 2025 growth was +32% orders / +39% GOV and Q1 2026 was +27% orders / +37% GOV; DoorDash's disclosed ex-Deliveroo (organic) growth was materially lower (Q4 2025 orders +20%; Q1 2026 orders +16%, GOV +24%). Panel uses the reported consolidated figures.",
+      "Marketplace GOV / Total Orders include Wolt (from the 2022 acquisition) and, from Q4 2025, Deliveroo; all reported in USD (foreign currency translated). DoorDash estimated currency added ~2% to Q1 2026 Marketplace GOV Y/Y growth.",
+      "SEC EDGAR HTML/JSON endpoints (sec.gov/data.sec.gov) returned HTTP 403 to the fetch tool; exact figures were instead extracted directly from the identical DoorDash IR-hosted press-release PDFs (s22.q4cdn.com), which are the same Exhibit 99.1 documents filed on the 8-Ks. SEC 8-K exhibit URLs for cross-reference: Q4'22 dashq42022ex991.htm; Q1'23 dashq12023ex991-earningspr.htm; Q3'23 dashq32023ex991-earningspr.htm; Q4'23 dashq42023ex991-pressrelea.htm; Q1'25 q12025dashex991-pressrelea.htm."
+    ]
+  },
+  "CART": {
+    "quarters": [
+      {
+        "period": "2023Q3",
+        "gmv_musd": 7494,
+        "ad_revenue_musd": 222,
+        "orders_m": 66.2,
+        "aov_usd": 113,
+        "advertiser_count": 5500,
+        "take_rate_pct": 10.2
+      },
+      {
+        "period": "2023Q4",
+        "gmv_musd": 7891,
+        "ad_revenue_musd": 243,
+        "orders_m": 70.1,
+        "aov_usd": 113,
+        "advertiser_count": 5500,
+        "take_rate_pct": 10.2
+      },
+      {
+        "period": "2024Q1",
+        "gmv_musd": 8319,
+        "ad_revenue_musd": 217,
+        "orders_m": 72.8,
+        "aov_usd": 114,
+        "advertiser_count": 5500,
+        "take_rate_pct": 9.9
+      },
+      {
+        "period": "2024Q2",
+        "gmv_musd": 8194,
+        "ad_revenue_musd": 228,
+        "orders_m": 70.8,
+        "aov_usd": 116,
+        "advertiser_count": 6000,
+        "take_rate_pct": 10
+      },
+      {
+        "period": "2024Q3",
+        "gmv_musd": 8303,
+        "ad_revenue_musd": 246,
+        "orders_m": 72.9,
+        "aov_usd": 114,
+        "advertiser_count": 6000,
+        "take_rate_pct": 10.3
+      },
+      {
+        "period": "2024Q4",
+        "gmv_musd": 8645,
+        "ad_revenue_musd": 267,
+        "orders_m": 77.5,
+        "aov_usd": 112,
+        "advertiser_count": 7000,
+        "take_rate_pct": 10.2
+      },
+      {
+        "period": "2025Q1",
+        "gmv_musd": 9122,
+        "ad_revenue_musd": 247,
+        "orders_m": 83.2,
+        "aov_usd": 110,
+        "advertiser_count": 7000,
+        "take_rate_pct": 9.8
+      },
+      {
+        "period": "2025Q2",
+        "gmv_musd": 9081,
+        "ad_revenue_musd": 255,
+        "orders_m": 82.7,
+        "aov_usd": 110,
+        "advertiser_count": 7500,
+        "take_rate_pct": 10.1
+      },
+      {
+        "period": "2025Q3",
+        "gmv_musd": 9170,
+        "ad_revenue_musd": 269,
+        "orders_m": 83.4,
+        "aov_usd": 110,
+        "advertiser_count": 7500,
+        "take_rate_pct": 10.2
+      },
+      {
+        "period": "2025Q4",
+        "gmv_musd": 9852,
+        "ad_revenue_musd": 294,
+        "orders_m": 89.5,
+        "aov_usd": 110,
+        "advertiser_count": 9000,
+        "take_rate_pct": 10.1
+      },
+      {
+        "period": "2026Q1",
+        "gmv_musd": 10288,
+        "ad_revenue_musd": 286,
+        "orders_m": 91.2,
+        "aov_usd": 113,
+        "advertiser_count": 9000,
+        "take_rate_pct": 9.9
+      }
+    ],
+    "coverage_summary": "Instacart (Maplebear Inc, CIK 1579091; fiscal quarters = calendar quarters). For every quarter Q3-2023 (first public) through Q1-2026, Instacart filed an 8-K (Item 2.02) whose exhibit is a detailed Shareholder Letter (Q3'23-Q4'25) or, starting Q1'26, a text press release. These were fetched from SEC EDGAR 8-K exhibits via curl (WebFetch is 403-blocked on sec.gov and times out on the IR PDFs). The letters' financial-statement TABLES are rendered as images (not machine-readable), but each letter's narrative 'Financial Highlights' section explicitly states every figure needed. FULLY EXTRACTABLE and disclosed for all 11 quarters: GTV ($M), advertising & other revenue ($M), orders (M), and total take-rate (total revenue as % of GTV, which the company states verbatim as 'representing X% of GTV'). AOV: disclosed as an absolute dollar value for 8 of 11 quarters (Q3'23-Q1'25 plus Q4'25 'approximately $110'); for Q2'25, Q3'25, Q1'26 only the YoY % change is stated, so AOV is a GTV/orders proxy (validated to within ~$1 against every disclosed quarter). Advertiser/brand count: disclosed all 11 quarters but only as approximate floors ('more than/over N active brand partners'), not precise counts. Total revenue and transaction revenue are also disclosed (used to derive take-rate) though not fields in this schema. Pre-IPO quarters (2022Q4, 2023Q1, 2023Q2) are NOT disclosed at quarterly granularity in the S-1/424B4 (only annual FY2020-2022 and six-month H1 2022/2023), so they are left null. All figures are current-period (Q4 quarterly figures used, never the co-reported full-year totals).",
+    "currency": "USD",
+    "gaps": [
+      "Pre-IPO quarters 2022Q4, 2023Q1, 2023Q2 left null: the S-1/424B4 IPO prospectus discloses GTV/orders/revenue only at annual (FY2020-2022) and six-month (H1 2022 = $14.9B GTV; H1 2023) granularity, not by individual quarter, so a quarterly split cannot be produced without fabrication.",
+      "AOV absolute dollar value NOT disclosed for Q2-2025, Q3-2025, and Q1-2026 (letters/PR give only the YoY % change). Reported as a GTV/orders proxy (Q2'25 $109.8, Q3'25 $110.0, Q1'26 $112.8, rounded); this proxy matches Instacart's disclosed AOV within ~$1 in every quarter where both are available. Q4-2025 AOV ($110) is disclosed only as 'approximately $110'.",
+      "Advertiser/brand count is disclosed for all 11 quarters only as an approximate floor ('more than'/'over' N active brand partners), not an exact count; values recorded are those thresholds (5,500 -> 6,000 -> 7,000 -> 7,500 -> 9,000). The Q1-2026 'over 9,000 brand partners' figure carries a footnote and appears to reference the Q4-2025 count rather than a fresh Q1-2026 measurement.",
+      "Financial-statement and 'Key Financial and Operating Metrics' tables inside the shareholder letters are embedded as images (non-machine-readable); every figure here is taken from the letters'/press releases' narrative 'Financial Highlights' text, which states the same numbers verbatim. Figures cross-check against the co-reported 10-Q/10-K XBRL revenue totals.",
+      "SEC.gov and the Instacart IR PDF static-files could not be retrieved via the WebFetch tool (403 / timeout); all SEC EDGAR 8-K exhibits were fetched via curl with a compliant User-Agent. Sources are exclusively SEC EDGAR 8-K exhibits (shareholder letters / press releases) \u2014 i.e., company IR filings.",
+      "Transaction revenue and total revenue are disclosed every quarter (e.g., Q1'26 transaction revenue $733M representing 7.1% of GTV) but are not fields in this schema; take_rate_pct is populated with total revenue as a % of GTV as disclosed."
+    ]
+  }
+}

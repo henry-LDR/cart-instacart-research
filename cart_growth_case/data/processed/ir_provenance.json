@@ -1,0 +1,1442 @@
+[
+  {
+    "metric": "Delivery Gross Bookings",
+    "period": "2022Q4",
+    "value": 14315,
+    "tier": "disclosed",
+    "quote": "Gross Bookings: ... Delivery  13,444  14,315  6 %  14 % (columns: Q4 2021 | Q4 2022 | % | % constant currency)",
+    "source": "Uber Q4 & FY2022 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_financials/2022/q4/Uber-Q4-22-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Delivery Gross Bookings",
+    "period": "2023Q1",
+    "value": 15026,
+    "tier": "disclosed",
+    "quote": "Gross Bookings: ... Delivery  13,903  15,026  8 %  12 % (columns: Q1 2022 | Q1 2023)",
+    "source": "Uber Q1 2023 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_financials/2023/q1/Uber-Q1-23-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Delivery Gross Bookings",
+    "period": "2023Q4",
+    "value": 17011,
+    "tier": "disclosed",
+    "quote": "Gross Bookings: ... Delivery  14,315  17,011  19 %  17 % (columns: Q4 2022 | Q4 2023)",
+    "source": "Uber Q4 & FY2023 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_earnings/2023/q4/earnings-result/Uber-Q4-23-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Delivery Gross Bookings",
+    "period": "2024Q4",
+    "value": 20126,
+    "tier": "disclosed",
+    "quote": "Gross Bookings: ... Delivery  17,011  20,126  18 %  18 % (columns: Q4 2023 | Q4 2024)",
+    "source": "Uber Q4 & FY2024 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_earnings/2024/q4/earnings-result/Uber-Q4-24-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Delivery Gross Bookings",
+    "period": "2025Q3",
+    "value": 23322,
+    "tier": "disclosed",
+    "quote": "Gross Bookings: ... Delivery  18,663  23,322  25 %  24 % (columns: Q3 2024 | Q3 2025)",
+    "source": "Uber Q3 2025 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_earnings/2025/q3/earnings-result/Uber-Q3-25-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Delivery Gross Bookings",
+    "period": "2025Q4",
+    "value": 25431,
+    "tier": "disclosed",
+    "quote": "Gross Bookings: ... Delivery  20,126  25,431  26 %  26 % (columns: Q4 2024 | Q4 2025)",
+    "source": "Uber Q4 & FY2025 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_earnings/2025/q4/earnings-result/Uber-Q4-25-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Delivery Gross Bookings",
+    "period": "2026Q1",
+    "value": 25992,
+    "tier": "disclosed",
+    "quote": "Gross Bookings: ... Delivery  20,377  25,992  28 %  23 % (columns: Q1 2025 | Q1 2026)",
+    "source": "Uber Q1 2026 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_earnings/2026/q1/earnings-result/Uber-Q1-26-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Delivery Gross Bookings",
+    "period": "2025Q1",
+    "value": 20377,
+    "tier": "disclosed",
+    "quote": "Gross Bookings: ... Delivery  17,699  20,377  15 %  18 % (columns: Q1 2024 | Q1 2025)",
+    "source": "Uber Q1 2025 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_earnings/2025/q1/earnings-result/Uber-Q1-25-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Delivery Gross Bookings",
+    "period": "2025Q2",
+    "value": 21734,
+    "tier": "disclosed",
+    "quote": "Gross Bookings: ... Delivery  18,126  21,734  20 %  20 % (columns: Q2 2024 | Q2 2025)",
+    "source": "Uber Q2 2025 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_earnings/2025/q2/earnings-result/Uber-Q2-25-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Advertising revenue run-rate (annualized)",
+    "period": "2022Q4",
+    "value": 500,
+    "tier": "disclosed",
+    "quote": "Active advertising merchants during the quarter exceeded 315K. Our revenue run-rate from Advertising exceeded $500 million.",
+    "source": "Uber Q4 & FY2022 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_financials/2022/q4/Uber-Q4-22-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Advertising revenue run-rate (annualized)",
+    "period": "2023Q2",
+    "value": 650,
+    "tier": "disclosed",
+    "quote": "Active advertising merchants during the quarter exceeded 400K. Our revenue run-rate from Advertising exceeded $650 million.",
+    "source": "Uber Q2 2023 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_earnings/2023/q2/earnings-result/Uber-Q2-23-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Advertising revenue run-rate (annualized)",
+    "period": "2024Q2",
+    "value": 1000,
+    "tier": "disclosed",
+    "quote": "Advertising: Our revenue run-rate from Advertising exceeded $1 billion.",
+    "source": "Uber Q2 2024 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_earnings/2024/q2/earnings-result/Uber-Q2-24-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Active advertising merchants (advertiser_count)",
+    "period": "2023Q4",
+    "value": 550000,
+    "tier": "disclosed",
+    "quote": "Active advertising merchants during the quarter exceeded 550K, up 75% YoY.",
+    "source": "Uber Q4 & FY2023 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_earnings/2023/q4/earnings-result/Uber-Q4-23-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Total combined Trips (NOT Delivery-only; documents orders_m gap)",
+    "period": "2026Q1",
+    "value": 3643,
+    "tier": "disclosed",
+    "quote": "Trips  3,036  3,643  20 % (columns: Q1 2025 | Q1 2026). Trips defined as completed consumer Mobility rides and Delivery orders combined.",
+    "source": "Uber Q1 2026 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_earnings/2026/q1/earnings-result/Uber-Q1-26-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Delivery segment Revenue (take_rate numerator)",
+    "period": "2026Q1",
+    "value": 5068,
+    "tier": "disclosed",
+    "quote": "Revenue: ... Delivery  3,777  5,068  34 %  28 % (columns: Q1 2025 | Q1 2026)",
+    "source": "Uber Q1 2026 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_earnings/2026/q1/earnings-result/Uber-Q1-26-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Delivery take rate (Delivery Revenue / Delivery Gross Bookings)",
+    "period": "2026Q1",
+    "value": 19.5,
+    "tier": "proxy",
+    "quote": "Computed: Delivery Revenue 5,068 / Delivery Gross Bookings 25,992 = 19.5%. Both inputs disclosed in the Q1 2026 press-release segment tables.",
+    "source": "Uber Q1 2026 Earnings Press Release (computed)",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_earnings/2026/q1/earnings-result/Uber-Q1-26-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "Delivery segment Revenue (take_rate numerator)",
+    "period": "2022Q4",
+    "value": 2931,
+    "tier": "disclosed",
+    "quote": "Revenue: ... Delivery  2,420  2,931  21 %  33 % (columns: Q4 2021 | Q4 2022)",
+    "source": "Uber Q4 & FY2022 Earnings Press Release",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_financials/2022/q4/Uber-Q4-22-Earnings-Press-Release.pdf",
+    "ticker": "UBER"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2026Q1",
+    "value": 22197,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q1 2026 earnings press release), Business & Financial Metrics table",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000092/exhibit991erebayq12026.htm",
+    "quote": "Gross Merchandise Volume $ 22,197 ... (narrative: Gross Merchandise Volume (\"GMV\") of $22.2 billion, up 18% on an as-reported basis and up 14% on an FX-Neutral basis)",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2025Q4",
+    "value": 21237,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q4 2025 earnings press release), Business & Financial Metrics table",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000017/exhibit991erebayq42025.htm",
+    "quote": "Gross Merchandise Volume $ 21,237 ... (narrative: Gross Merchandise Volume (\"GMV\") of $21.2 billion, up 10% on an as-reported basis and up 8% on an FX-Neutral basis)",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2025Q3",
+    "value": 20105,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q3 2025 earnings press release), Business & Financial Metrics table",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508825000124/exhibit991erebayq32025.htm",
+    "quote": "Gross Merchandise Volume $ 20,105 ... (narrative: Gross Merchandise Volume (\"GMV\") of $20.1 billion, up 10% on an as-reported basis and up 8% on an FX-Neutral basis)",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2025Q2",
+    "value": 19514,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q2 2025 earnings press release), Business & Financial Metrics table",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508825000075/exhibit991erebayq22025.htm",
+    "quote": "Gross Merchandise Volume $ 19,514 ... (narrative: Gross Merchandise Volume (\"GMV\") of $19.5 billion, up 6% on an as-reported basis and up 4% on an FX-Neutral basis)",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2025Q1",
+    "value": 18753,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q1 2025 earnings press release), Business & Financial Metrics table",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508825000058/exhibit991erebayq12025.htm",
+    "quote": "Gross Merchandise Volume $ 18,753 ... (narrative: Gross Merchandise Volume (\"GMV\") of $18.8 billion, up 1% on an as-reported basis and up 2% on an FX-Neutral basis)",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2024Q4",
+    "value": 19320,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q4 2024 earnings press release), Business & Financial Metrics table",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508825000034/exhibit991erebayq42024.htm",
+    "quote": "Gross Merchandise Volume $ 19,320 ... (narrative: Gross Merchandise Volume (\"GMV\") of $19.3 billion, up 4% on an as-reported basis and up 3% on an FX-Neutral basis)",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2024Q2",
+    "value": 18418,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q2 2024 earnings press release), Business & Financial Metrics table",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508824000143/exhibit991erebayq22024.htm",
+    "quote": "Gross Merchandise Volume $ 18,418 ... (narrative: Gross Merchandise Volume (GMV) was $18.4 billion, up 1% on an as-reported and FX-Neutral basis)",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2024Q1",
+    "value": 18623,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q1 2024 earnings press release), Business & Financial Metrics table",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508824000073/exhibit991erebayq12024.htm",
+    "quote": "Gross Merchandise Volume $ 18,623 ... (narrative: Gross Merchandise Volume (GMV) was $18.6 billion, up 1% on an as-reported basis and roughly flat on an FX-Neutral basis)",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2022Q4",
+    "value": 18227,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q4 2022 earnings press release), Business & Financial Metrics table",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508823000004/exhibit991erebayq42022.htm",
+    "quote": "Gross Merchandise Volume $ 18,227 ... (narrative: Gross Merchandise Volume (GMV) was $18.2 billion, down 12% on an as-reported basis and down 6% on an FX-Neutral basis)",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "ad_revenue_musd",
+    "period": "2026Q1",
+    "value": 555,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q1 2026 earnings press release), Other Selected Financial and Operational Results",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000092/exhibit991erebayq12026.htm",
+    "quote": "First-party advertising products on the eBay platform delivered $555 million of revenue in the first quarter of 2026, up 33% on an as-reported basis and up 28% on an FX-Neutral basis.",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "ad_revenue_musd",
+    "period": "2025Q4",
+    "value": 517,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q4 2025 earnings press release), Other Selected Financial and Operational Results",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000017/exhibit991erebayq42025.htm",
+    "quote": "First-party advertising products on the eBay platform delivered $517 million of revenue in the fourth quarter of 2025, up 19% on an as-reported basis and up 17% on an FX-Neutral basis.",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "ad_revenue_musd",
+    "period": "2025Q3",
+    "value": 496,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q3 2025 earnings press release), Other Selected Financial and Operational Results",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508825000124/exhibit991erebayq32025.htm",
+    "quote": "First-party advertising products on the eBay platform delivered $496 million of revenue in the third quarter of 2025, up 25% on an as-reported basis and up 23% on an FX-Neutral basis.",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "ad_revenue_musd",
+    "period": "2025Q1",
+    "value": 418,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q1 2025 earnings press release), Business Highlights",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508825000058/exhibit991erebayq12025.htm",
+    "quote": "First-party advertising products on the eBay platform delivered $418 million of revenue in the first quarter, up 13% on an as-reported basis and up 14% on an FX-Neutral basis.",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "ad_revenue_musd",
+    "period": "2024Q4",
+    "value": 434,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q4 2024 earnings press release), Business Highlights",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508825000034/exhibit991erebayq42024.htm",
+    "quote": "The company's first-party advertising products delivered $434 million of revenue in the fourth quarter, up 18% on an as-reported basis and up 16% on an FX-Neutral basis.",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "ad_revenue_musd",
+    "period": "2024Q1",
+    "value": 370,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q1 2024 earnings press release), Business Highlights",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508824000073/exhibit991erebayq12024.htm",
+    "quote": "eBay's first-party advertising products delivered $370 million of revenue in the first quarter, up 30% on an as-reported basis and up 28% on an FX-Neutral basis.",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "ad_revenue_musd",
+    "period": "2023Q1",
+    "value": 285,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q1 2023 earnings press release), Business Highlights",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000162828023013226/exhibit991erebayq12023.htm",
+    "quote": "eBay's first-party advertising products, primarily driven by Promoted Listings, delivered $285 million of revenue in the first quarter, up 27% on an as-reported basis and up 31% on an FX-Neutral basis.",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "ad_revenue_musd",
+    "period": "2022Q4",
+    "value": 276,
+    "tier": "disclosed",
+    "source": "eBay 8-K Exhibit 99.1 (Q4 2022 earnings press release), Business Highlights",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508823000004/exhibit991erebayq42022.htm",
+    "quote": "eBay's first party advertising products, primarily driven by Promoted Listings, delivered $276 million of revenue in the fourth quarter, up 19% on an as-reported basis and up 27% on an FX-Neutral basis.",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "ad_revenue_musd",
+    "period": "2024Q2",
+    "value": null,
+    "tier": "unavailable",
+    "source": "eBay 8-K Exhibit 99.1 (Q2 2024 earnings press release) \u2014 advertising not disclosed in this exhibit",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508824000143/exhibit991erebayq22024.htm",
+    "quote": "No advertising figure disclosed: the word 'advertising' does not appear anywhere in the Q2 2024 Exhibit 99.1 press release (the only quarter of the 14 to omit it). Management reportedly cited ~$384M first-party ad revenue (+12% FX-neutral) on the Q2 2024 earnings call, but that is not a written IR source and is not used here.",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "take_rate_pct",
+    "period": "2026Q1",
+    "value": null,
+    "tier": "unavailable",
+    "source": "eBay 8-K Exhibit 99.1 (Q1 2026 earnings press release)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000092/exhibit991erebayq12026.htm",
+    "quote": "eBay does not disclose a marketplace/transaction take rate. It discloses only total advertising revenue as a % of GMV: 'The company's total advertising offerings generated $581 million of revenue in the first quarter of 2026, representing 2.6% of GMV.' (ad take rate, not transaction take rate)",
+    "ticker": "EBAY"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2022Q4",
+    "value": 9615,
+    "tier": "disclosed",
+    "source": "MELI Q4 2022 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959023000004/meli-q42022xex991.htm",
+    "quote": "Gross merchandise volume 34,449 28,351 9,615 7,957 (KPI table columns: FY2022, FY2021, Q4'22, Q4'21); headline: '$9.6 billion Gross Merchandise Volume, up 34.7% year-over-year on an FX neutral basis'",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2024Q1",
+    "value": 11365,
+    "tier": "disclosed",
+    "source": "MELI Q1 2024 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959024000015/meli-20240502xex991.htm",
+    "quote": "Gross merchandise volume $ 11,365 $ 9,434 (Three Months Ended March 31, columns 2024, 2023); headline '$11.4 billion Gross Merchandise Volume'",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2023Q4",
+    "value": 13450,
+    "tier": "disclosed",
+    "source": "MELI Q4 2023 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959024000005/meli-20240222xex991.htm",
+    "quote": "Gross merchandise volume $ 44,749 $ 34,449 $ 13,450 $ 9,615 (columns: FY2023, FY2022, Q4'23, Q4'22); headline '$13.5 billion Gross Merchandise Volume, up 39.9% YoY'",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2024Q4",
+    "value": 14548,
+    "tier": "disclosed",
+    "source": "MELI Q4 2024 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959025000004/meli-20250220xex991.htm",
+    "quote": "Gross merchandise volume $ 51,467 $ 44,749 $ 14,548 $ 13,450 (columns: FY2024, FY2023, Q4'24, Q4'23); headline '$14.5 billion Gross Merchandise Volume, up 8% YoY and 56% FX-neutral'",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2025Q3",
+    "value": 16543,
+    "tier": "disclosed",
+    "source": "MELI Q3 2025 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959025000048/meli-20251029xex991.htm",
+    "quote": "Gross merchandise volume 45,131 36,919 16,543 12,907 (columns: 9M2025, 9M2024, Q3'25, Q3'24); headline 'Gross Merchandise Volume of $16.5 billion, up 28% YoY and 35% FX-neutral'",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2025Q4",
+    "value": 19906,
+    "tier": "disclosed",
+    "source": "MELI Q4 2025 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000003/meli-20260224xex991.htm",
+    "quote": "Gross merchandise volume 65,037 51,467 19,906 14,548 (columns: FY2025, FY2024, Q4'25, Q4'24); headline 'Gross Merchandise Volume of $19.9 billion, up 36.8% YoY and 36.5% FX-neutral'",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2026Q1",
+    "value": 18951,
+    "tier": "disclosed",
+    "source": "MELI Q1 2026 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000014/meli-20260507xex991.htm",
+    "quote": "Gross merchandise volume 18,951 13,330 (Three Months Ended March 31, columns 2026, 2025); headline 'Gross Merchandise Volume of $19.0 billion, up 42% YoY and 36% FX-neutral'",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "orders_m (items sold, proxy for orders)",
+    "period": "2025Q4",
+    "value": 752,
+    "tier": "proxy",
+    "source": "MELI Q4 2025 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000003/meli-20260224xex991.htm",
+    "quote": "Number of items sold 2,429 1,787 752 525 (columns: FY2025, FY2024, Q4'25, Q4'24). MELI reports items sold, not order count; used as proxy for orders.",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "orders_m (items sold, proxy for orders)",
+    "period": "2026Q1",
+    "value": 722,
+    "tier": "proxy",
+    "source": "MELI Q1 2026 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000014/meli-20260507xex991.htm",
+    "quote": "Number of items sold 722 492 (Q1'26, Q1'25). Items sold used as proxy for orders.",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "ad_revenue_musd (proxy = 1.4% of GMV)",
+    "period": "2022Q4",
+    "value": 135,
+    "tier": "proxy",
+    "source": "MELI Q4 2022 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959023000004/meli-q42022xex991.htm",
+    "quote": "Mercado Ads continued to grow at a rapid pace in 2022 in all key geographies, with revenue as a percentage of GMV reaching 1.4% in Q4'22. Proxy = 1.4% x $9,615M GMV.",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "ad_revenue_musd (proxy = 2.0% of GMV)",
+    "period": "2024Q2",
+    "value": 253,
+    "tier": "proxy",
+    "source": "MELI Q2 2024 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959024000023/meli-20240801xex991.htm",
+    "quote": "Our Ads business continues to scale, with revenue equivalent to 2.0% of GMV (+40bps YoY) and growing 51% YoY in Q2'24. Proxy = 2.0% x $12,647M GMV.",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "ad_revenue_musd (proxy = 2.1% of GMV)",
+    "period": "2024Q4",
+    "value": 306,
+    "tier": "proxy",
+    "source": "MELI Q4 2024 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959025000004/meli-20250220xex991.htm",
+    "quote": "This helped ads revenue to grow 41% YoY (88% FX-neutral) in Q4'24 and reach 2.1% of GMV. Proxy = 2.1% x $14,548M GMV.",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "ad_revenue_musd (dollar figure not disclosed; growth only)",
+    "period": "2025Q1",
+    "value": null,
+    "tier": "unavailable",
+    "source": "MELI Q1 2025 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959025000025/meli-20250507xex991.htm",
+    "quote": "Advertising revenue grew 50% YoY on an FX-neutral basis in Q1'25. No %-of-GMV or dollar amount disclosed; cannot derive a reliable proxy.",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "ad_revenue_musd (dollar figure not disclosed; growth only)",
+    "period": "2025Q4",
+    "value": null,
+    "tier": "unavailable",
+    "source": "MELI Q4 2025 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000003/meli-20260224xex991.htm",
+    "quote": "Revenue growth accelerated through the year, culminating in FX-neutral growth of 67% YoY in Q4'25 (70% in USD). No %-of-GMV or dollar amount disclosed.",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "ad_revenue_musd (dollar figure not disclosed; growth only)",
+    "period": "2026Q1",
+    "value": null,
+    "tier": "unavailable",
+    "source": "MELI Q1 2026 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000014/meli-20260507xex991.htm",
+    "quote": "...this strong momentum continued in Q1'26 with ads revenue growth of 63% YoY on an FX-neutral basis and 73% in US dollars. No %-of-GMV or dollar amount disclosed.",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "advertiser_count (new advertisers in year, not total)",
+    "period": "2023Q4",
+    "value": null,
+    "tier": "unavailable",
+    "source": "MELI Q4 2023 Letter to Shareholders, 8-K Ex-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959024000005/meli-20240222xex991.htm",
+    "quote": "We welcomed almost 50,000 new advertisers to our Ads platform in 2023. This is a FY2023 net-add count, not a total quarterly advertiser count; MELI does not disclose an advertiser count per quarter.",
+    "ticker": "MELI"
+  },
+  {
+    "metric": "GMS (consolidated)",
+    "period": "2022Q4",
+    "value": 4033.8,
+    "tier": "disclosed",
+    "source": "Etsy 8-K Ex-99.1, Q4/FY2022 press release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063723000010/exhibit99112312022.htm",
+    "quote": "GMS (1) $ 4,033,782 $ 4,201,277 (4.0) %  ... GMS was $4.0 billion, down 4.0% year-over-year; Etsy marketplace reported GMS of $3.7 billion",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "Services revenue (ads proxy)",
+    "period": "2022Q4",
+    "value": 207.1,
+    "tier": "proxy",
+    "source": "Etsy 8-K Ex-99.1, Q4/FY2022 press release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063723000010/exhibit99112312022.htm",
+    "quote": "Services revenue $ 207,083 (Services = on-site Etsy Ads + shipping labels + subscriptions; ads not separately disclosed)",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "Revenue take rate",
+    "period": "2022Q4",
+    "value": 20,
+    "tier": "proxy",
+    "source": "Etsy 8-K Ex-99.1, Q4/FY2022 press release (computed = revenue/GMS; not stated)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063723000010/exhibit99112312022.htm",
+    "quote": "Revenue $ 807,241 ... GMS (1) $ 4,033,782 (807,241/4,033,782 = 20.0%)",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "Revenue take rate",
+    "period": "2023Q1",
+    "value": 20.7,
+    "tier": "disclosed",
+    "source": "Etsy 8-K Ex-99.1, Q1 2023 press release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063723000047/exhibit991q12023.htm",
+    "quote": "with a take rate (i.e., consolidated revenue divided by consolidated GMS) of 20.7%",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "GMS (consolidated)",
+    "period": "2023Q4",
+    "value": 4007.4,
+    "tier": "disclosed",
+    "source": "Etsy 8-K Ex-99.1, Q4/FY2023 press release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063724000011/exhibit99112312023.htm",
+    "quote": "GMS (1) $ 4,007,404 ...  Services revenue $ 226,527",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "GMS (consolidated)",
+    "period": "2024Q4",
+    "value": 3735.9,
+    "tier": "disclosed",
+    "source": "Etsy 8-K Ex-99.1, Q4/FY2024 press release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063725000015/exhibit99112312024.htm",
+    "quote": "GMS (1) $ 3,735,942 ... take rate (i.e., consolidated revenue divided by consolidated GMS) of 22.8%",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "Services revenue (ads proxy)",
+    "period": "2024Q4",
+    "value": 244.9,
+    "tier": "proxy",
+    "source": "Etsy 8-K Ex-99.1, Q4/FY2024 press release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063725000015/exhibit99112312024.htm",
+    "quote": "Services revenue $ 244,852",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "Revenue take rate",
+    "period": "2025Q1",
+    "value": 23.3,
+    "tier": "disclosed",
+    "source": "Etsy 8-K Ex-99.1, Q1 2025 press release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063725000038/exhibit991q12025.htm",
+    "quote": "Revenue take rate (2) 23.3 % 20.6 %  ... GMS (1) $ 2,793,336 ... Services revenue $ 192,681",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "Revenue take rate",
+    "period": "2025Q3",
+    "value": 24.9,
+    "tier": "disclosed",
+    "source": "Etsy 8-K Ex-99.1, Q3 2025 press release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063725000098/exhibit991q32025.htm",
+    "quote": "Revenue take rate (2) 24.9 % 22.7 %  ... GMS (1) $ 2,724,665 ... Services revenue $ 209,968",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "GMS (consolidated)",
+    "period": "2025Q4",
+    "value": 3592.7,
+    "tier": "disclosed",
+    "source": "Etsy 8-K Ex-99.1, Q4/FY2025 press release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063726000017/exhibit99112312025.htm",
+    "quote": "GMS (1) $ 3,592,650 $ 3,735,942 (3.8) %  ... GMS was $3,592.6 million, up 2.4% ... excluding Reverb from the prior-year period",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "Etsy marketplace GMS (segment)",
+    "period": "2025Q4",
+    "value": 3292.9,
+    "tier": "disclosed",
+    "source": "Etsy 8-K Ex-99.1, Q4/FY2025 press release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063726000017/exhibit99112312025.htm",
+    "quote": "Etsy marketplace performance highlights: GMS was $3,292.9 million, up 0.1% year-over-year",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "Services revenue (ads proxy)",
+    "period": "2025Q4",
+    "value": 269.2,
+    "tier": "proxy",
+    "source": "Etsy 8-K Ex-99.1, Q4/FY2025 press release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063726000017/exhibit99112312025.htm",
+    "quote": "Services revenue $ 269,194 $ 244,852 9.9 % ... Growth in revenue was primarily driven by continued strong consolidated on-site ads performance",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "Revenue take rate",
+    "period": "2025Q4",
+    "value": 24.5,
+    "tier": "disclosed",
+    "source": "Etsy 8-K Ex-99.1, Q4/FY2025 press release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063726000017/exhibit99112312025.htm",
+    "quote": "Revenue take rate (2) 24.5 % 22.8 % 170 bps ... Take rate was 24.5%",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "GMS (continuing ops = Etsy marketplace)",
+    "period": "2026Q1",
+    "value": 2460.2,
+    "tier": "disclosed",
+    "source": "Etsy 8-K Ex-99.1, Q1 2026 Shareholder Letter",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063726000042/q126shareholderletter.htm",
+    "quote": "GMS (2) $ 2,460,195 $ 2,559,821 ... (3.9) % [continuing operations; Depop presented as discontinued operations]",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "Services revenue (ads proxy)",
+    "period": "2026Q1",
+    "value": 198.5,
+    "tier": "proxy",
+    "source": "Etsy 8-K Ex-99.1, Q1 2026 Shareholder Letter",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063726000042/q126shareholderletter.htm",
+    "quote": "Services revenue $ 198,504 ... up 7.9% year-over-year on a continuing operations basis",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "Revenue take rate",
+    "period": "2026Q1",
+    "value": 25.7,
+    "tier": "disclosed",
+    "source": "Etsy 8-K Ex-99.1, Q1 2026 Shareholder Letter",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063726000042/q126shareholderletter.htm",
+    "quote": "Revenue take rate (3) 25.7 % 23.9 % ... Etsy marketplace take rate expansion was led by Etsy Ads",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "advertiser_count / orders / AOV",
+    "period": "all",
+    "value": null,
+    "tier": "unavailable",
+    "source": "Etsy IR/SEC filings",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001370637",
+    "quote": "Etsy does not disclose number of advertisers, order/transaction count, or average order value in any period; it reports GMS, active buyers, active sellers, and (annually) TTM GMS per active buyer ($121 at 2025Q4)",
+    "ticker": "ETSY"
+  },
+  {
+    "metric": "FY2023 global advertising revenue (full year, $M)",
+    "period": "FY2023 (ended Jan 2023)",
+    "value": 2700,
+    "tier": "disclosed",
+    "source": "Walmart Q4 FY23 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000010/earningsreleasefy23q4.htm",
+    "quote": "Global advertising business grew nearly 30% to reach $2.7 billion, led by Walmart Connect in the U.S. and Flipkart Ads.",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "FY2024 global advertising revenue (full year, $M)",
+    "period": "FY2024 (ended Jan 2024)",
+    "value": 3400,
+    "tier": "disclosed",
+    "source": "Walmart Q4 FY24 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000019/earningsreleasefy24q4.htm",
+    "quote": "Global advertising business grew approximately 28% to reach $3.4 billion",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "FY2025 global advertising revenue (full year, $M)",
+    "period": "FY2025 (ended Jan 2025)",
+    "value": 4400,
+    "tier": "disclosed",
+    "source": "Walmart Q4 FY25 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000010/earningsreleasefy25q4.htm",
+    "quote": "Global advertising business grew 27% to reach $4.4 billion",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "FY2026 global advertising revenue (full year, $M, incl. Vizio)",
+    "period": "FY2026 (ended Jan 2026)",
+    "value": 6400,
+    "tier": "disclosed",
+    "source": "Walmart Q4 FY26 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000032/earningsreleasefy26q4.htm",
+    "quote": "Global advertising business grew 46% to nearly $6.4 billion, including VIZIO",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "FY2024 global eCommerce sales (full year, $M)",
+    "period": "FY2024 (ended Jan 2024)",
+    "value": 100000,
+    "tier": "disclosed",
+    "source": "Walmart Q4 FY24 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000019/earningsreleasefy24q4.htm",
+    "quote": "eCommerce up 23% globally, surpassing $100 billion for the year ... We crossed $100 billion in eCommerce sales",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % (quote also: Walmart Connect U.S. %, US eCommerce %)",
+    "period": "2022Q4",
+    "value": 20,
+    "tier": "disclosed",
+    "source": "Walmart Q4 FY23 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000010/earningsreleasefy23q4.htm",
+    "quote": "Global advertising business grew over 20%, led by 41% growth at Walmart Connect in the U.S. ... Walmart U.S. grew comp sales 8.3%, with eCommerce growth of 17%",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % (quote also: Walmart Connect U.S. %, global & US eCommerce %)",
+    "period": "2023Q1",
+    "value": 30,
+    "tier": "disclosed",
+    "source": "Walmart Q1 FY24 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000043/earningsreleasefy24q1.htm",
+    "quote": "Global advertising business grew over 30% ... eCommerce up 26% globally ... Walmart U.S.: Growth in eCommerce of 27% ... Walmart Connect advertising grew nearly 40%",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % (quote also: Walmart Connect U.S. %, global & US eCommerce %)",
+    "period": "2023Q2",
+    "value": 35,
+    "tier": "disclosed",
+    "source": "Walmart Q2 FY24 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000088/earningsreleasefy24q2.htm",
+    "quote": "Global advertising business grew approximately 35% ... eCommerce up 24% globally ... Walmart Connect advertising sales grew 36% ... Walmart U.S. Growth in eCommerce of 24%",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % (quote also: Walmart Connect U.S. %, global & US eCommerce %)",
+    "period": "2023Q3",
+    "value": 20,
+    "tier": "disclosed",
+    "source": "Walmart Q3 FY24 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000124/earningsreleasefy24q3.htm",
+    "quote": "Global advertising business grew approximately 20%, affected by BBD moving to Q4. Walmart Connect up 26%, Sam's Club MAP up 27% ... eCommerce up 15% globally ... Walmart U.S. Growth in eCommerce of 24%",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % (quote also: Walmart Connect U.S. %, global & US eCommerce %)",
+    "period": "2023Q4",
+    "value": 33,
+    "tier": "disclosed",
+    "source": "Walmart Q4 FY24 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000019/earningsreleasefy24q4.htm",
+    "quote": "Global advertising business grew approximately 33%, including 22% for Walmart Connect in the U.S. ... Global eCommerce sales grew 23% ... Walmart U.S. Growth in eCommerce of 17%",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % (quote also: Walmart Connect U.S. %, global & US eCommerce %)",
+    "period": "2024Q1",
+    "value": 24,
+    "tier": "disclosed",
+    "source": "Walmart Q1 FY25 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000088/earningsreleasefy25q1.htm",
+    "quote": "Global advertising business grew 24%, including 26% for Walmart Connect in the U.S. ... Global eCommerce sales grew 21% ... Walmart U.S. Growth in eCommerce of 22%",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % (quote also: Walmart Connect U.S. %, global & US eCommerce %)",
+    "period": "2024Q2",
+    "value": 26,
+    "tier": "disclosed",
+    "source": "Walmart Q2 FY25 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000131/earningsreleasefy25q2.htm",
+    "quote": "Global advertising business grew 26%, including 30% for Walmart Connect in the U.S. ... Global eCommerce sales grew 21% ... Walmart U.S.: Strong momentum in eCommerce with growth of 22%",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % (quote also: Walmart Connect U.S. %, global & US eCommerce %)",
+    "period": "2024Q3",
+    "value": 28,
+    "tier": "disclosed",
+    "source": "Walmart Q3 FY25 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000170/earningsreleasefy25q3.htm",
+    "quote": "Global advertising business grew 28%, including 26% for Walmart Connect in the U.S. ... Global eCommerce sales grew 27% ... Walmart U.S.: E-commerce sales up 22% ... Walmart Connect grew 26%",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % (quote also: Walmart Connect U.S. %, global & US eCommerce %)",
+    "period": "2024Q4",
+    "value": 29,
+    "tier": "disclosed",
+    "source": "Walmart Q4 FY25 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000010/earningsreleasefy25q4.htm",
+    "quote": "Global advertising business grew 29%, including 24% for Walmart Connect in the U.S. ... Global eCommerce sales grew 16% ... Walmart U.S.: eCommerce sales up 20% ... Walmart Connect advertising sales increased 24% aided by 50% growth in marketplace seller advertiser counts",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % incl. Vizio (quote also: Walmart Connect U.S. ex-Vizio %, eCommerce %)",
+    "period": "2025Q1",
+    "value": 50,
+    "tier": "disclosed",
+    "source": "Walmart Q1 FY26 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000069/earningsreleasefy26q1.htm",
+    "quote": "Global advertising business grew 50%, including VIZIO; Walmart Connect in the U.S. up 31% ... Global eCommerce sales grew 22% ... Walmart U.S.: eCommerce sales up 21% ... a 31% increase in Walmart Connect sales (ex-VIZIO)",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % incl. Vizio (quote also: Walmart Connect U.S. ex-Vizio %, eCommerce %)",
+    "period": "2025Q2",
+    "value": 46,
+    "tier": "disclosed",
+    "source": "Walmart Q2 FY26 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000120/earningsreleasefy26q2.htm",
+    "quote": "Global advertising business grew 46%, including VIZIO; Walmart Connect in the U.S. up 31% ... Global eCommerce sales grew 25% ... Walmart U.S.: eCommerce sales accelerated with 26% growth ... a 31% increase in Walmart Connect sales (ex-VIZIO)",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % incl. Vizio (quote also: Walmart Connect U.S. ex-Vizio %, eCommerce %)",
+    "period": "2025Q3",
+    "value": 53,
+    "tier": "disclosed",
+    "source": "Walmart Q3 FY26 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000177/earningsreleasefy26q3.htm",
+    "quote": "Global advertising business up 53%, including VIZIO; Walmart Connect in the U.S. up 33% ... Global eCommerce sales grew 27% ... Walmart U.S.: eCommerce sales accelerated with 28% growth ... a 33% increase in Walmart Connect sales (ex-VIZIO)",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % incl. Vizio (quote also: Walmart Connect U.S. ex-Vizio %, eCommerce %)",
+    "period": "2025Q4",
+    "value": 37,
+    "tier": "disclosed",
+    "source": "Walmart Q4 FY26 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000032/earningsreleasefy26q4.htm",
+    "quote": "Global advertising business up 37%, including VIZIO; Walmart Connect in the U.S. up 41% ... Global eCommerce sales grew 24% ... Walmart U.S.: eCommerce sales up 27% ... 41% increase in Walmart Connect sales (ex-VIZIO)",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "Global advertising YoY % (quote also: Walmart U.S. advertising %, Walmart Connect ex-Vizio %, eCommerce %)",
+    "period": "2026Q1",
+    "value": 37,
+    "tier": "disclosed",
+    "source": "Walmart Q1 FY27 earnings release (SEC 8-K Ex-99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000095/earningsreleasefy27q1.htm",
+    "quote": "Global advertising business up 37%, with strength across segments. Walmart U.S. advertising up 36% ... Global eCommerce sales grew 26% ... Walmart U.S.: eCommerce sales increased 26% ... up 36% overall, including 44% increase in Walmart Connect (ex-VIZIO)",
+    "ticker": "WMT"
+  },
+  {
+    "metric": "ad_revenue_musd (Advertising services net sales)",
+    "period": "2022Q4",
+    "value": 11557,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q4 2022 earnings release (Supplemental Financial Information, in millions), current/rightmost column",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000002/amzn-20221231xex991.htm",
+    "quote": "Advertising services (4) ... $ 11,557 (three months ended December 31, 2022; +23% Y/Y)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "ad_revenue_musd (Advertising services net sales)",
+    "period": "2023Q4",
+    "value": 14654,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q4 2023 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000006/amzn-20231231xex991.htm",
+    "quote": "Advertising services (4) ... $ 14,654 (three months ended December 31, 2023)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "ad_revenue_musd (Advertising services net sales)",
+    "period": "2024Q3",
+    "value": 14331,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q3 2024 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000158/amzn-20240930xex991.htm",
+    "quote": "Advertising services (4) ... $ 14,331 (three months ended September 30, 2024)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "ad_revenue_musd (Advertising services net sales)",
+    "period": "2024Q4",
+    "value": 17288,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q4 2024 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000002/amzn-20241231xex991.htm",
+    "quote": "Advertising services (4) ... $ 17,288 (three months ended December 31, 2024)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "ad_revenue_musd (Advertising services net sales)",
+    "period": "2025Q1",
+    "value": 13921,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q1 2025 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000034/amzn-20250331xex991.htm",
+    "quote": "Advertising services (4) ... $ 13,921 (three months ended March 31, 2025)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "ad_revenue_musd (Advertising services net sales)",
+    "period": "2025Q4",
+    "value": 21317,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q4 2025 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/amzn-20251231xex991.htm",
+    "quote": "Advertising services (4) ... $ 21,317 (three months ended December 31, 2025)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "ad_revenue_musd (Advertising services net sales)",
+    "period": "2026Q1",
+    "value": 17243,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q1 2026 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260331xex991.htm",
+    "quote": "Advertising services (4) ... $ 17,243 ... 24 % (three months ended March 31, 2026)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "Online stores net sales (GMV-proxy component)",
+    "period": "2022Q4",
+    "value": 64531,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q4 2022 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000002/amzn-20221231xex991.htm",
+    "quote": "Online stores (1) ... $ 64,531 (three months ended December 31, 2022)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "Third-party seller services net sales (GMV-proxy component)",
+    "period": "2022Q4",
+    "value": 36339,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q4 2022 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000002/amzn-20221231xex991.htm",
+    "quote": "Third-party seller services (3) ... $ 36,339 (three months ended December 31, 2022)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "gmv_musd = PROXY (Online stores + Third-party seller services)",
+    "period": "2022Q4",
+    "value": 100870,
+    "tier": "proxy",
+    "source": "Derived sum of two disclosed Amazon revenue lines; Amazon does not report GMV",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000002/amzn-20221231xex991.htm",
+    "quote": "Online stores $64,531 + Third-party seller services $36,339 = $100,870 (proxy, not an Amazon-reported figure)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "Online stores net sales (GMV-proxy component)",
+    "period": "2023Q4",
+    "value": 70543,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q4 2023 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000006/amzn-20231231xex991.htm",
+    "quote": "Online stores (1) ... $ 70,543 (three months ended December 31, 2023)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "Third-party seller services net sales (GMV-proxy component)",
+    "period": "2023Q4",
+    "value": 43559,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q4 2023 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000006/amzn-20231231xex991.htm",
+    "quote": "Third-party seller services (3) ... $ 43,559 (three months ended December 31, 2023)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "Online stores net sales (GMV-proxy component)",
+    "period": "2025Q4",
+    "value": 82988,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q4 2025 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/amzn-20251231xex991.htm",
+    "quote": "Online stores (1) ... $ 82,988 (three months ended December 31, 2025)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "Third-party seller services net sales (GMV-proxy component)",
+    "period": "2025Q4",
+    "value": 52816,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q4 2025 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/amzn-20251231xex991.htm",
+    "quote": "Third-party seller services (3) ... $ 52,816 (three months ended December 31, 2025)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "Online stores net sales (GMV-proxy component)",
+    "period": "2026Q1",
+    "value": 64254,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q1 2026 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260331xex991.htm",
+    "quote": "Online stores (1) ... $ 64,254 ... 12 % (three months ended March 31, 2026)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "Third-party seller services net sales (GMV-proxy component)",
+    "period": "2026Q1",
+    "value": 41578,
+    "tier": "disclosed",
+    "source": "Amazon 8-K Ex-99.1 Q1 2026 earnings release (Supplemental Financial Information, in millions)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260331xex991.htm",
+    "quote": "Third-party seller services (3) ... $ 41,578 ... 14 % (three months ended March 31, 2026)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "gmv_musd = PROXY (Online stores + Third-party seller services)",
+    "period": "2026Q1",
+    "value": 105832,
+    "tier": "proxy",
+    "source": "Derived sum of two disclosed Amazon revenue lines; Amazon does not report GMV",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260331xex991.htm",
+    "quote": "Online stores $64,254 + Third-party seller services $41,578 = $105,832 (proxy, not an Amazon-reported figure)",
+    "ticker": "AMZN"
+  },
+  {
+    "metric": "Total Orders",
+    "period": "2022Q4",
+    "value": 467,
+    "tier": "disclosed",
+    "quote": "Q4 2022 Total Orders increased 27% Y/Y to 467 million from 369 million in Q4 2021.",
+    "source": "DoorDash Q4 2022 Shareholder Letter (Form 8-K, Exhibit 99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828023003889/dashq42022ex991.htm",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Marketplace GOV",
+    "period": "2022Q4",
+    "value": 14446,
+    "tier": "disclosed",
+    "quote": "Marketplace GOV ... Dec. 31, 2022 ... $ 14,446 (Key Business and Financial Metrics table, trailing-5-quarter columns)",
+    "source": "DoorDash Q4 2023 Earnings Press Release (Form 8-K, Ex-99.1), metrics table",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2023/q4/DASH-Q4-23-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Marketplace GOV",
+    "period": "2023Q1",
+    "value": 15913,
+    "tier": "disclosed",
+    "quote": "Marketplace GOV ... Mar. 31, 2023 ... $ 15,913",
+    "source": "DoorDash Q4 2023 Earnings Press Release (Ex-99.1), metrics table",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2023/q4/DASH-Q4-23-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Marketplace GOV",
+    "period": "2023Q2",
+    "value": 16468,
+    "tier": "disclosed",
+    "quote": "Marketplace GOV ... Jun. 30, 2023 ... $ 16,468",
+    "source": "DoorDash Q4 2023 Earnings Press Release (Ex-99.1), metrics table",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2023/q4/DASH-Q4-23-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Marketplace GOV",
+    "period": "2023Q3",
+    "value": 16751,
+    "tier": "disclosed",
+    "quote": "Marketplace GOV ... Sept. 30, 2023 ... $ 16,751",
+    "source": "DoorDash Q4 2023 Earnings Press Release (Ex-99.1), metrics table",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2023/q4/DASH-Q4-23-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Total Orders & Marketplace GOV",
+    "period": "2023Q4",
+    "value": 17639,
+    "tier": "disclosed",
+    "quote": "Total Orders increased 23% Y/Y to 574 million and Marketplace GOV increased 22% Y/Y to $17.6 billion. [table: Total Orders 574; Marketplace GOV $ 17,639; Net Revenue Margin 13.1%]",
+    "source": "DoorDash Q4 2023 Earnings Press Release (Ex-99.1)",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2023/q4/DASH-Q4-23-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Total Orders & Marketplace GOV",
+    "period": "2024Q1",
+    "value": 19239,
+    "tier": "disclosed",
+    "quote": "Table (Mar. 31, 2024): Total Orders 620; Marketplace GOV $ 19,239; highlight: 'Marketplace GOV increased 21% Y/Y to $19.2 billion'",
+    "source": "DoorDash Q1 2025 Earnings Press Release (Ex-99.1), metrics table showing Q1 2024-Q1 2025",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2025/q1/Q1-2025-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Marketplace GOV",
+    "period": "2024Q2",
+    "value": 19711,
+    "tier": "disclosed",
+    "quote": "Marketplace GOV ... Jun. 30, 2024 ... $ 19,711 (Total Orders 635)",
+    "source": "DoorDash Q1 2025 Earnings Press Release (Ex-99.1), metrics table",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2025/q1/Q1-2025-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Marketplace GOV",
+    "period": "2024Q3",
+    "value": 20002,
+    "tier": "disclosed",
+    "quote": "Marketplace GOV ... Sept. 30, 2024 ... $ 20,002 (Total Orders 643)",
+    "source": "DoorDash Q1 2025 Earnings Press Release (Ex-99.1), metrics table",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2025/q1/Q1-2025-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Marketplace GOV",
+    "period": "2024Q4",
+    "value": 21279,
+    "tier": "disclosed",
+    "quote": "Marketplace GOV ... Dec. 31, 2024 ... $ 21,279 (Total Orders 685; Net Revenue Margin 13.5%)",
+    "source": "DoorDash Q1 2025 Earnings Press Release (Ex-99.1), metrics table",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2025/q1/Q1-2025-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Total Orders & Marketplace GOV",
+    "period": "2025Q1",
+    "value": 23076,
+    "tier": "disclosed",
+    "quote": "Total Orders increased 18% year-over-year (Y/Y) to 732 million and Marketplace GOV increased 20% Y/Y to $23.1 billion. [table: Total Orders 732; Marketplace GOV $ 23,076]",
+    "source": "DoorDash Q1 2025 Earnings Press Release (Ex-99.1)",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2025/q1/Q1-2025-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Marketplace GOV",
+    "period": "2025Q2",
+    "value": 24244,
+    "tier": "disclosed",
+    "quote": "Marketplace GOV ... Jun. 30, 2025 ... $ 24,244 (Total Orders 761; Net Revenue Margin 13.5%)",
+    "source": "DoorDash Q1 2026 Earnings Press Release (Ex-99.1), metrics table",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2026/q1/Q1-2026-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Marketplace GOV",
+    "period": "2025Q3",
+    "value": 25015,
+    "tier": "disclosed",
+    "quote": "Marketplace GOV ... Sept. 30, 2025 ... $ 25,015 (Total Orders 776; Net Revenue Margin 13.8%)",
+    "source": "DoorDash Q1 2026 Earnings Press Release (Ex-99.1), metrics table",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2026/q1/Q1-2026-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Total Orders & Marketplace GOV",
+    "period": "2025Q4",
+    "value": 29683,
+    "tier": "disclosed",
+    "quote": "Table (Dec. 31, 2025): Total Orders 903; Marketplace GOV $ 29,683; Net Revenue Margin 13.3% (Y/Y growth +32% orders / +39% GOV; ex-Deliveroo orders +20%)",
+    "source": "DoorDash Q1 2026 Earnings Press Release (Ex-99.1), metrics table (Q4 2025 col); highlight from Q4 2025 IR release",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2026/q1/Q1-2026-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Total Orders & Marketplace GOV",
+    "period": "2026Q1",
+    "value": 31604,
+    "tier": "disclosed",
+    "quote": "Total Orders increased 27% year-over-year (Y/Y) to 933 million. Marketplace GOV increased 37% Y/Y to $31.6 billion. [table: Total Orders 933; Marketplace GOV $ 31,604; Net Revenue Margin 12.8%]",
+    "source": "DoorDash Q1 2026 Earnings Press Release (Ex-99.1)",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2026/q1/Q1-2026-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Marketplace GOV (definition)",
+    "period": "2026Q1",
+    "value": null,
+    "tier": "disclosed",
+    "quote": "We define Marketplace GOV as the total dollar value of orders completed on our marketplaces, including taxes, tips, and any applicable consumer fees, including membership fees related to DashPass, Wolt+, and Deliveroo Plus.",
+    "source": "DoorDash Q1 2026 Earnings Press Release (Ex-99.1), Non-GAAP/definitions",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2026/q1/Q1-2026-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Net Revenue Margin (=take_rate_pct, definition)",
+    "period": "2026Q1",
+    "value": 12.8,
+    "tier": "disclosed",
+    "quote": "We define Net Revenue Margin as revenue expressed as a percentage of Marketplace GOV. [Q1 2026 Net Revenue Margin 12.8%]",
+    "source": "DoorDash Q1 2026 Earnings Press Release (Ex-99.1)",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2026/q1/Q1-2026-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Advertising revenue",
+    "period": "2023Q4",
+    "value": null,
+    "tier": "unavailable",
+    "quote": "In addition to strong growth in Marketplace GOV, improvements to logistics efficiency and quality and a growing contribution from advertising helped drive Q4 2023 revenue up 27% Y/Y to $2.3 billion. (advertising is referenced only qualitatively; no quarterly $ amount is disclosed)",
+    "source": "DoorDash Q4 2023 Earnings Press Release (Ex-99.1)",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2023/q4/DASH-Q4-23-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "Marketplace GOV ex-Deliveroo (organic caveat)",
+    "period": "2026Q1",
+    "value": null,
+    "tier": "disclosed",
+    "quote": "Excluding the acquisition of Deliveroo, Marketplace GOV increased 24% Y/Y in Q1 2026. ... Excluding the acquisition of Deliveroo, Total Orders increased 16% Y/Y in Q1 2026.",
+    "source": "DoorDash Q1 2026 Earnings Press Release (Ex-99.1), Q1 2026 Financial Performance",
+    "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2026/q1/Q1-2026-Earnings-Press-Release.pdf",
+    "ticker": "DASH"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2023Q3",
+    "value": 7494,
+    "tier": "disclosed",
+    "quote": "GTV of $7,494 million, up 6% year-over-year",
+    "source": "Instacart Q3 2023 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909123000009/q323earningsshareholderl.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "ad_revenue_musd",
+    "period": "2023Q3",
+    "value": 222,
+    "tier": "disclosed",
+    "quote": "Advertising & other revenue of $222 million, up 19% year-over-year, representing 3.0% of GTV",
+    "source": "Instacart Q3 2023 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909123000009/q323earningsshareholderl.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "orders_m",
+    "period": "2023Q3",
+    "value": 66.2,
+    "tier": "disclosed",
+    "quote": "Orders of 66.2 million, up 4% year-over-year",
+    "source": "Instacart Q3 2023 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909123000009/q323earningsshareholderl.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "aov_usd",
+    "period": "2023Q3",
+    "value": 113,
+    "tier": "disclosed",
+    "quote": "AOV of $113, up 2% year-over-year",
+    "source": "Instacart Q3 2023 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909123000009/q323earningsshareholderl.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "advertiser_count",
+    "period": "2023Q3",
+    "value": 5500,
+    "tier": "disclosed",
+    "quote": "Our advertising solutions connect our more than 5,500 active brand partners with high-intent customers",
+    "source": "Instacart Q3 2023 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909123000009/q323earningsshareholderl.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "take_rate_pct",
+    "period": "2023Q3",
+    "value": 10.2,
+    "tier": "disclosed",
+    "quote": "Total revenue of $764 million, up 14% year-over-year, representing 10.2% of GTV",
+    "source": "Instacart Q3 2023 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909123000009/q323earningsshareholderl.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2023Q4",
+    "value": 7891,
+    "tier": "disclosed",
+    "quote": "GTV of $7,891 million, up 7% year-over-year (quarter); AOV of $113, up 1% year-over-year; orders of 70.1 million",
+    "source": "Instacart Q4 & FY2023 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909124000006/q423shareholderletter.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "take_rate_pct",
+    "period": "2024Q1",
+    "value": 9.9,
+    "tier": "disclosed",
+    "quote": "Total revenue of $820 million, up 8% year-over-year, representing 9.9% of GTV",
+    "source": "Instacart Q1 2024 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909124000056/cartfirstquarter2024shar.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2024Q3",
+    "value": 8303,
+    "tier": "disclosed",
+    "quote": "GTV of $8,303 million, up 11% year-over-year; Total revenue of $852 million, up 12% year-over-year, representing 10.3% of GTV",
+    "source": "Instacart Q3 2024 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909124000099/cartthirdquarter2024shar.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "aov_usd",
+    "period": "2025Q1",
+    "value": 110,
+    "tier": "disclosed",
+    "quote": "average order value (AOV) of $110, decreased 4% year-over-year",
+    "source": "Instacart Q1 2025 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909125000040/cartfirstquarter2025shar.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "ad_revenue_musd",
+    "period": "2025Q1",
+    "value": 247,
+    "tier": "disclosed",
+    "quote": "Advertising & other revenue of $247 million, up 14% year-over-year, representing 2.7% of GTV",
+    "source": "Instacart Q1 2025 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909125000040/cartfirstquarter2025shar.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "aov_usd",
+    "period": "2025Q2",
+    "value": 110,
+    "tier": "proxy",
+    "quote": "average order value (AOV) decreased 5% year-over-year (absolute AOV not stated); proxy = GTV $9,081M / orders 82.7M = $109.8",
+    "source": "Instacart Q2 2025 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909125000063/cartsecondquarter2025sha.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "take_rate_pct",
+    "period": "2025Q3",
+    "value": 10.2,
+    "tier": "disclosed",
+    "quote": "Total revenue of $939 million, up 10% year-over-year, representing 10.2% of GTV",
+    "source": "Instacart Q3 2025 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909125000095/cartthirdquarter2025shar.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2025Q4",
+    "value": 9852,
+    "tier": "disclosed",
+    "quote": "GTV of $9,852 million, up 14% year-over-year; Orders of 89.5 million, up 16% year-over-year",
+    "source": "Instacart Q4 & FY2025 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000006/cartfourthquarter2025sha.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "ad_revenue_musd",
+    "period": "2025Q4",
+    "value": 294,
+    "tier": "disclosed",
+    "quote": "Advertising & other revenue of $294 million, up 10% year-over-year, representing 3.0% of GTV",
+    "source": "Instacart Q4 & FY2025 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000006/cartfourthquarter2025sha.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "advertiser_count",
+    "period": "2025Q4",
+    "value": 9000,
+    "tier": "disclosed",
+    "quote": "we now have more than 9,000 active brands that advertised on our platform in Q4, up from over 7,000",
+    "source": "Instacart Q4 & FY2025 Shareholder Letter (8-K Ex. 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000006/cartfourthquarter2025sha.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "gmv_musd",
+    "period": "2026Q1",
+    "value": 10288,
+    "tier": "disclosed",
+    "quote": "GTV of $10,288 million, up 13% year-over-year",
+    "source": "Instacart Q1 2026 Press Release (8-K Ex. 99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000032/q12026pressrelease.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "ad_revenue_musd",
+    "period": "2026Q1",
+    "value": 286,
+    "tier": "disclosed",
+    "quote": "Advertising and other revenue of $286 million, up 16% year-over-year, representing 2.8% of GTV",
+    "source": "Instacart Q1 2026 Press Release (8-K Ex. 99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000032/q12026pressrelease.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "take_rate_pct",
+    "period": "2026Q1",
+    "value": 9.9,
+    "tier": "disclosed",
+    "quote": "Total revenue of $1,019 million, up 14% year-over-year, representing 9.9% of GTV",
+    "source": "Instacart Q1 2026 Press Release (8-K Ex. 99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000032/q12026pressrelease.htm",
+    "ticker": "CART"
+  },
+  {
+    "metric": "advertiser_count",
+    "period": "2026Q1",
+    "value": 9000,
+    "tier": "disclosed",
+    "quote": "across the over 9,000 brand partners (2) on our platform (footnoted; count appears carried from Q4 2025)",
+    "source": "Instacart Q1 2026 Press Release (8-K Ex. 99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000032/q12026pressrelease.htm",
+    "ticker": "CART"
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "cart_quarterly_revenue": [
+    {
+      "period_end": "2023-09-30",
+      "fy": 2023,
+      "fp": "Q3",
+      "revenue_M": 764.0,
+      "tier": "disclosed",
+      "source": "CART 10-Q 0001579091-23-000013"
+    },
+    {
+      "period_end": "2024-03-31",
+      "fy": 2024,
+      "fp": "Q1",
+      "revenue_M": 820.0,
+      "tier": "disclosed",
+      "source": "CART 10-Q 0001579091-24-000064"
+    },
+    {
+      "period_end": "2024-06-30",
+      "fy": 2024,
+      "fp": "Q2",
+      "revenue_M": 823.0,
+      "tier": "disclosed",
+      "source": "CART 10-Q 0001579091-24-000087"
+    },
+    {
+      "period_end": "2024-09-30",
+      "fy": 2024,
+      "fp": "Q3",
+      "revenue_M": 852.0,
+      "tier": "disclosed",
+      "source": "CART 10-Q 0001579091-24-000103"
+    },
+    {
+      "period_end": "2024-12-31",
+      "fy": 2024,
+      "fp": "Q4",
+      "revenue_M": 883.0,
+      "tier": "disclosed-derived",
+      "source": "FY(10-K) minus Q1-Q3(10-Q)"
+    },
+    {
+      "period_end": "2025-03-31",
+      "fy": 2025,
+      "fp": "Q1",
+      "revenue_M": 897.0,
+      "tier": "disclosed",
+      "source": "CART 10-Q 0001579091-25-000048"
+    },
+    {
+      "period_end": "2025-06-30",
+      "fy": 2025,
+      "fp": "Q2",
+      "revenue_M": 914.0,
+      "tier": "disclosed",
+      "source": "CART 10-Q 0001579091-25-000067"
+    },
+    {
+      "period_end": "2025-09-30",
+      "fy": 2025,
+      "fp": "Q3",
+      "revenue_M": 939.0,
+      "tier": "disclosed",
+      "source": "CART 10-Q 0001579091-25-000097"
+    },
+    {
+      "period_end": "2025-12-31",
+      "fy": 2025,
+      "fp": "Q4",
+      "revenue_M": 992.0,
+      "tier": "disclosed-derived",
+      "source": "FY(10-K) minus Q1-Q3(10-Q)"
+    },
+    {
+      "period_end": "2026-03-31",
+      "fy": 2026,
+      "fp": "Q1",
+      "revenue_M": 1019.0,
+      "tier": "disclosed",
+      "source": "CART 10-Q 0001579091-26-000036"
+    }
+  ],
+  "cart_annual_revenue_M": {
+    "2021": 1834.0,
+    "2022": 2551.0,
+    "2023": 3042.0,
+    "2024": 3378.0,
+    "2025": 3742.0
+  },
+  "note": "Quarterly revenue from XBRL 10-Q (period-end-accurate); Q4 derived from 10-K FY minus Q1-Q3. GTV/orders/AOV are NOT XBRL-tagged (see priors.json / research)."
+}

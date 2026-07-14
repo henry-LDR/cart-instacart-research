@@ -1,0 +1,16 @@
+# Excluded: proprietary/reference file, not part of this repo
+/CART_Model.xlsx
+
+# Cached raw EDGAR/FRED pulls — large (~79MB) and fully re-fetchable via
+# `python run_all.py --refresh` (see each project's README). Processed/derived
+# outputs (data/processed/, sim/out/, models/out/, geo/out/) ARE tracked.
+cart_growth_case/data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db

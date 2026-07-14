@@ -1,0 +1,68 @@
+{
+  "UBER": {
+    "n_quarters": 14,
+    "gmv_filled": 14,
+    "ad_filled": 3,
+    "summary": "Source basis: Uber's own IR quarterly earnings press releases (Exhibit 99.1 equivalents, hosted on s23.q4cdn.com; older two also on SEC EDGAR as 8-K exhibits). Uber reports in USD, so no currency conversion. Panel covers all 14 calendar quarters 2022Q4\u20132026Q1 (2026Q1, reported May 6 2026, is the lat"
+  },
+  "EBAY": {
+    "n_quarters": 14,
+    "gmv_filled": 14,
+    "ad_filled": 13,
+    "summary": "Source basis: SEC EDGAR 8-K Exhibit 99.1 earnings press releases (CIK 0001065088) for all 14 quarters 2022Q4-2026Q1 were located and used as primary IR sources. eBay does NOT publish separate shareholder letters or earnings slide decks for these quarters; the Exhibit 99.1 press release is the primar"
+  },
+  "MELI": {
+    "n_quarters": 14,
+    "gmv_filled": 14,
+    "ad_filled": 8,
+    "summary": "IR artifacts: For all 14 quarters (2022Q4\u20132026Q1) MercadoLibre's quarterly earnings press release / \"Letter to Shareholders\" is filed as SEC 8-K Exhibit 99.1 (data.sec.gov CIK 0001099590); earnings presentation decks and 10-Q/10-K also exist. I sourced every figure from the 8-K Ex-99.1 letters (auth"
+  },
+  "ETSY": {
+    "n_quarters": 14,
+    "gmv_filled": 14,
+    "ad_filled": 14,
+    "summary": "Sources are all IR/SEC primary: Etsy 8-K earnings press releases (Exhibit 99.1) for 2022Q4-2025Q4, the Q1 2026 Shareholder Letter (8-K Ex-99.1), plus 10-Q/10-K, all on sec.gov EDGAR (CIK 1370637). Etsy reports in USD. EXTRACTABLE every quarter: consolidated GMS ($M), total Revenue, Marketplace reven"
+  },
+  "WMT": {
+    "n_quarters": 14,
+    "gmv_filled": 0,
+    "ad_filled": 0,
+    "summary": "IR artifacts: Walmart posts a full earnings press release (also filed as SEC 8-K Item 2.02 Exhibit 99.1), an earnings presentation deck, plus 10-K/10-Q for every quarter in scope; all figures below are from the 8-K/press-release exhibits on sec.gov. FISCAL OFFSET: Walmart's fiscal year ends Jan 31. "
+  },
+  "AMZN": {
+    "n_quarters": 14,
+    "gmv_filled": 14,
+    "ad_filled": 14,
+    "summary": "IR artifacts available and used: Amazon quarterly earnings press releases filed as 8-K Exhibit 99.1 on SEC EDGAR (sec.gov) exist for ALL 14 target quarters (2022Q4 filed 2023-02-02 through 2026Q1 filed 2026-04-29); each EX-99.1 contains a \"Supplemental Financial Information and Business Metrics\" sec"
+  },
+  "DASH": {
+    "n_quarters": 14,
+    "gmv_filled": 14,
+    "ad_filled": 0,
+    "summary": "DoorDash (NASDAQ: DASH) reports in USD; consolidated Marketplace GOV/Total Orders include international operations (Wolt from 2022; Deliveroo consolidated from ~Oct 2025) translated to USD. IR artifacts exist for every quarter 2022Q4-2026Q1: each quarterly 8-K Ex-99.1 earnings press release (and, fo"
+  },
+  "CART": {
+    "n_quarters": 11,
+    "gmv_filled": 11,
+    "ad_filled": 11,
+    "summary": "Instacart (Maplebear Inc, CIK 1579091; fiscal quarters = calendar quarters). For every quarter Q3-2023 (first public) through Q1-2026, Instacart filed an 8-K (Item 2.02) whose exhibit is a detailed Shareholder Letter (Q3'23-Q4'25) or, starting Q1'26, a text press release. These were fetched from SEC"
+  },
+  "_cart_deepdive_reconciliation": {
+    "source": "cart_deepdive/priors.json (disclosed)",
+    "reused": [],
+    "cart_gtv_history_annual": {
+      "2023": 30322,
+      "2024": 33461,
+      "2025": 37224
+    },
+    "cart_ad_history_annual": {
+      "2023": 871,
+      "2024": 959,
+      "2025": 1065
+    },
+    "cart_advertisers": 9000
+  },
+  "_data_layer_caveats": [
+    "CART advertiser_count in panels.json: only 2023Q3=5500 and 2025Q4/2026Q1=9000 have an independently quoted citation in ir_provenance.json. The 8 interior-quarter values (6000/7000/7500 step-values) are NOT separately cited and should be treated as {modeled} interpolation between disclosed endpoints, not {disclosed} points -- despite panels.json coverage_summary text describing the full series as disclosed. Downstream reports (WS2, pitch.md) already correctly restrict factual claims to the two dated endpoints; this note corrects the data-layer manifest to match."
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "as_of": "2026-07-12",
+  "basis": "re-expression of take-rate scenarios in growth/margin terms; illustrative",
+  "fy2025_disclosed": {
+    "gtv": 37224,
+    "total_rev": 3742.0,
+    "ad_rev": 1065,
+    "ad_pct_gtv": 0.0286,
+    "adj_ebitda": 1087,
+    "ebitda_margin": 0.2905,
+    "note": "ad revenue $1065M ~= adj EBITDA $1087M: the ad business alone is ~the size of all profit"
+  },
+  "ad_decomposition": {
+    "2024": {
+      "advertisers": 7000,
+      "arpu_usd": 137000,
+      "ad_rev": 959
+    },
+    "2025": {
+      "advertisers": 9000,
+      "arpu_usd": 118333,
+      "ad_rev": 1065
+    },
+    "count_growth": 0.286,
+    "arpu_growth": -0.136,
+    "ad_rev_growth": 0.111,
+    "note": "FY2025 ad growth was carried by the count leg (+29%); ARPU fell (-14%) on mix shift to smaller advertisers -> take-rate flat in FY2025"
+  },
+  "bull_take_to_4_5pct": [
+    {
+      "year": 2026,
+      "gtv": 41319,
+      "ad_rev": 1318,
+      "ad_pct_gtv": 0.0319,
+      "total_rev": 4293,
+      "adj_ebitda": 1341,
+      "ebitda_margin": 0.3123
+    },
+    {
+      "year": 2027,
+      "gtv": 45451,
+      "ad_rev": 1598,
+      "ad_pct_gtv": 0.0352,
+      "total_rev": 4871,
+      "adj_ebitda": 1615,
+      "ebitda_margin": 0.3316
+    },
+    {
+      "year": 2028,
+      "gtv": 49768,
+      "ad_rev": 1913,
+      "ad_pct_gtv": 0.0384,
+      "total_rev": 5497,
+      "adj_ebitda": 1923,
+      "ebitda_margin": 0.3498
+    },
+    {
+      "year": 2029,
+      "gtv": 54247,
+      "ad_rev": 2263,
+      "ad_pct_gtv": 0.0417,
+      "total_rev": 6169,
+      "adj_ebitda": 2264,
+      "ebitda_margin": 0.3669
+    },
+    {
+      "year": 2030,
+      "gtv": 58858,
+      "ad_rev": 2649,
+      "ad_pct_gtv": 0.045,
+      "total_rev": 6886,
+      "adj_ebitda": 2638,
+      "ebitda_margin": 0.3831
+    }
+  ],
+  "floor_take_flat": [
+    {
+      "year": 2026,
+      "gtv": 41319,
+      "ad_rev": 1185,
+      "ad_pct_gtv": 0.0287,
+      "total_rev": 4160,
+      "adj_ebitda": 1222,
+      "ebitda_margin": 0.2936
+    },
+    {
+      "year": 2027,
+      "gtv": 45451,
+      "ad_rev": 1307,
+      "ad_pct_gtv": 0.0288,
+      "total_rev": 4580,
+      "adj_ebitda": 1353,
+      "ebitda_margin": 0.2955
+    },
+    {
+      "year": 2028,
+      "gtv": 49768,
+      "ad_rev": 1436,
+      "ad_pct_gtv": 0.0288,
+      "total_rev": 5019,
+      "adj_ebitda": 1493,
+      "ebitda_margin": 0.2974
+    },
+    {
+      "year": 2029,
+      "gtv": 54247,
+      "ad_rev": 1569,
+      "ad_pct_gtv": 0.0289,
+      "total_rev": 5475,
+      "adj_ebitda": 1639,
+      "ebitda_margin": 0.2993
+    },
+    {
+      "year": 2030,
+      "gtv": 58858,
+      "ad_rev": 1707,
+      "ad_pct_gtv": 0.029,
+      "total_rev": 5945,
+      "adj_ebitda": 1790,
+      "ebitda_margin": 0.3012
+    }
+  ],
+  "bull_take_to_4_5pct_summary": {
+    "rev_cagr_25_30": 0.13,
+    "ad_cagr_25_30": 0.2,
+    "ebitda_margin_2030": 0.3831
+  },
+  "floor_take_flat_summary": {
+    "rev_cagr_25_30": 0.097,
+    "ad_cagr_25_30": 0.099,
+    "ebitda_margin_2030": 0.3012
+  }
+}

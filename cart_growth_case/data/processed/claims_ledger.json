@@ -1,0 +1,73 @@
+{
+  "workstream": "WS5_synthesis",
+  "as_of": "2026-07-12",
+  "C10_lever_independence": {
+    "status": "computed",
+    "n": 7,
+    "raw_corr": 0.167,
+    "residual_corr_after_macro": 0.005,
+    "note": "small-n; low residual corr supports independent levers"
+  },
+  "claims_ledger": {
+    "C1": {
+      "claim": ">70% share of digital-first baskets >$75; large baskets ~75% of online grocery",
+      "verdict": "PARTIAL (disclosed point stat; no granular time series)",
+      "evidence": "CART discloses large-basket leadership qualitatively; not a testable time series.",
+      "provenance_tier": "disclosed/unavailable"
+    },
+    "C2": {
+      "claim": "CART basket structurally larger than DASH/UBER (company-wide AOV proxy)",
+      "verdict": "SUPPORTED vs. DASH (UBER untested)",
+      "evidence": "median company-wide AOV CART $113.0 vs {'DASH': 31.07} (~{'DASH': 3.6}x); gap trend {'CART_minus_DASH': {'median_gap_usd': 80.94, 'trend_usd_per_q': -0.63, 'n': 11}}. COMPANY-WIDE proxy (GMV/orders), NOT grocery-specific; UBER AOV {unavailable}.",
+      "provenance_tier": "proxy"
+    },
+    "C3": {
+      "claim": "3P competitors concentrated in smaller/convenience orders",
+      "verdict": "PARTIAL",
+      "evidence": "CART AOV ~{'DASH': 3.6}x DoorDash's $31.07 company-wide AOV \u2014 consistent with 3P skewing to small/convenience orders, but grocery-specific basket data is {unavailable}; directional only.",
+      "provenance_tier": "proxy"
+    },
+    "C4": {
+      "claim": "1P (Amazon/Walmart) delivery proprietary, not cross-platform -> no direct CART cannibalization",
+      "verdict": "SUPPORTED (structural/qualitative)",
+      "evidence": "structural/qualitative \u2014 Amazon/Walmart delivery is proprietary (own apps, own inventory), not a cross-retailer aggregator, so it does not list on CART; verify from product descriptions (not a regression).",
+      "provenance_tier": "disclosed"
+    },
+    "C5": {
+      "claim": "CART GTV growth resilient (not decelerating) recently",
+      "verdict": "SUPPORTED",
+      "evidence": "CART GTV YoY trajectory=accelerating, latest=0.1278, trend/q=0.0056.",
+      "provenance_tier": "disclosed"
+    },
+    "C6": {
+      "claim": "CART GTV discorrelated with 3P/1P after removing common online-grocery trend",
+      "verdict": "PARTIAL",
+      "evidence": "idiosyncratic residual corr CART~DASH=0.115, CART~UBER=-0.913 (raw {'CART': {'CART': 1.0, 'DASH': 0.942, 'UBER': 0.764}, 'DASH': {'CART': 0.942, 'DASH': 1.0, 'UBER': 0.886}, 'UBER': {'CART': 0.764, 'DASH': 0.886, 'UBER': 1.0}}); CAUTION: PCA on 3 series / n=7 is fragile, the CART~UBER extreme value is likely a small-sample artifact, not a reliable signal \u2014 weight CART~DASH more. Event study: CART GTV growth step after Kroger->DoorDash (2025Q4) = +3.1% (non-negative = no visible cannibalization, short post-window). Net: supportive but not decisive.",
+      "provenance_tier": "modeled"
+    },
+    "C7": {
+      "claim": "CART ad growth driven by take-rate/structural more than GTV (decoupling)",
+      "verdict": "REFUTED (on CART's own data)",
+      "evidence": "median take-rate share of ad growth=0.031 (i.e. ~3%) \u2014 ad take-rate has been roughly FLAT (~2.7-3.1% of GTV over the last 6 quarters); ad growth has largely RIDDEN GTV growth, not decoupled from it, on CART's own series. Regression is severely underpowered (n=7, df=2) so treat directionally, not as a precise estimate. Contrast with C9 (comps show decoupling) \u2014 CART itself has the smallest decoupling wedge (+0.3%) of the 5-comp panel; decoupling is a live OPTION for CART (advertiser count 5,500->9,000, i.e. +64%, is real headroom) but has not yet SHOWN UP in the take-rate.",
+      "provenance_tier": "modeled"
+    },
+    "C8": {
+      "claim": "Macro-adjusted CPG ad demand positive/rising (macro masking strength)",
+      "verdict": "REFUTED/UNTESTABLE",
+      "evidence": "does NOT support C8 (leans REFUTED/UNTESTABLE): the latest (2025) macro-adjusted CPG ad demand is -7.0% \u2014 spend fell MORE than macro explains \u2014 and the residual DIRECTION 2023->2025 is -20.6% (falling). Note the 2023-2025 MEAN residual is +1.5% (mildly positive) \u2014 but that average is carried entirely by a strong, now-stale 2023 print, and every year since has been negative and falling; the trend, not the 3-point average, is the relevant test of 'strength emerging now.' The 'macro masks underlying strength' claim is not supported by the structured annual signal. Caveat: the macro model is weak (R2=0.11, no significant control, n=13), so it has little power to strip macro out; the forward-guidance/intent signal that could better test C8 needs transcripts (UNAVAILABLE under IR-only). Net: C8 largely UNTESTABLE from structured data, and what data exists leans against the claim.",
+      "provenance_tier": "modeled/benchmark"
+    },
+    "C9": {
+      "claim": "In marketplace comps, ad revenue decouples from and outgrows GMV",
+      "verdict": "SUPPORTED",
+      "evidence": "panel ad~GMV beta=0.48 (CI [-0.014839112498992557, 0.9763199626727717]), within-R2=0.1661143501543232, 5/5 comps positive wedge.",
+      "provenance_tier": "disclosed/modeled"
+    },
+    "C10": {
+      "claim": "The two levers (GTV, ads) are genuinely independent",
+      "verdict": "PARTIAL",
+      "evidence": "residual corr(GTV_g, ad_g after macro)=0.005, raw=0.167, n=7. TENSION WITH C7: since ad_rev = take_rate x GTV and CART's take-rate has been roughly flat, ad growth mechanically tracks GTV growth on CART's own recent data \u2014 so the two 'levers' are not yet cleanly separate shocks in practice, even though the low measured residual correlation (small-n, n=7) looks clean. Capped at PARTIAL rather than SUPPORTED for that reason; independence is a live possibility (per C9's comp evidence) more than a demonstrated fact.",
+      "provenance_tier": "modeled"
+    }
+  }
+}

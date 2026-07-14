@@ -1,0 +1,263 @@
+{
+  "workstream": "WS2_elasticity",
+  "as_of": "2026-07-12",
+  "seed": 20260714,
+  "draws": 60000,
+  "honesty": "Elasticities are DERIVED from a logit whose price coefficient is drawn from literature priors \u2014 not estimated from CART data (unavailable). Uncertainty is propagated, not hidden.",
+  "own_price_elasticity": {
+    "n": 60000,
+    "mean": -0.7499999832528519,
+    "sd": 0.17440517559145227,
+    "p5": -1.0542185914378674,
+    "p10": -0.993836682181399,
+    "p25": -0.8740345749688878,
+    "p50": -0.7390226593627746,
+    "p75": -0.6227183900594981,
+    "p90": -0.5224841965616713,
+    "p95": -0.47197439510096645,
+    "min": -1.1989566586682194,
+    "max": -0.3513632760033418
+  },
+  "own_price_elasticity_segmented": {
+    "n": 60000,
+    "mean": -0.7349999835877948,
+    "sd": 0.17091707207962323,
+    "p5": -1.03313421960911,
+    "p10": -0.973959948537771,
+    "p25": -0.8565538834695101,
+    "p50": -0.7242422061755192,
+    "p75": -0.6102640222583081,
+    "p90": -0.5120345126304379,
+    "p95": -0.4625349071989472,
+    "min": -1.1749775254948551,
+    "max": -0.3443360104832749
+  },
+  "cross_price_elasticity_of_CART_demand": {
+    "P1": {
+      "n": 60000,
+      "mean": 0.06409391025609905,
+      "sd": 0.014904413229552207,
+      "p5": 0.04033424693101545,
+      "p10": 0.0446507412699018,
+      "p25": 0.05321660999802987,
+      "p50": 0.06315580408546792,
+      "p75": 0.0746937264795873,
+      "p90": 0.08493184071909324,
+      "p95": 0.09009199106495167,
+      "min": 0.03002699570975159,
+      "max": 0.1024610962634192
+    },
+    "in_store": {
+      "n": 60000,
+      "mean": 0.5022040487254239,
+      "sd": 0.11678264967529618,
+      "p5": 0.3160366098762002,
+      "p10": 0.34985824635659923,
+      "p25": 0.4169756049157466,
+      "p50": 0.4948535732256017,
+      "p75": 0.5852582827690503,
+      "p90": 0.6654784222776089,
+      "p95": 0.7059104755782638,
+      "min": 0.23527475162998393,
+      "max": 0.8028278688994176
+    },
+    "DASH": {
+      "n": 60000,
+      "mean": 0.02529250973547837,
+      "sd": 0.005881526266751217,
+      "p5": 0.015916556332726182,
+      "p10": 0.017619915897670677,
+      "p25": 0.021000148392978493,
+      "p50": 0.024922317632066447,
+      "p75": 0.02947537132023161,
+      "p90": 0.03351549936111678,
+      "p95": 0.03555177944354063,
+      "min": 0.011849145703257992,
+      "max": 0.04043283151855624
+    },
+    "UBER": {
+      "n": 60000,
+      "mean": 0.019767160243062493,
+      "sd": 0.00459666017348885,
+      "p5": 0.012439458275878324,
+      "p10": 0.013770705424696482,
+      "p25": 0.016412499303294067,
+      "p50": 0.019477839542768556,
+      "p75": 0.023036242516237853,
+      "p90": 0.026193772521045693,
+      "p95": 0.027785211057987997,
+      "min": 0.009260605780498919,
+      "max": 0.03159995856745422
+    }
+  },
+  "cross_note": "positive = substitute (competitor/channel price up -> CART demand up). Cross-elasticity vs 1P (P1) and in_store feeds the WS3 competition test.",
+  "gtv_price_effect_per_year": {
+    "n": 60000,
+    "mean": -6.48615904579822e-05,
+    "sd": 0.019306206022235824,
+    "p5": -0.031731161440179866,
+    "p10": -0.02358639213000242,
+    "p25": -0.011689361088162042,
+    "p50": -3.93478888360832e-08,
+    "p75": 0.011625270813175936,
+    "p90": 0.023484371492656003,
+    "p95": 0.031420334554338625,
+    "min": -0.09911431375822433,
+    "max": 0.10251934619894287
+  },
+  "aov_vs_orders": {
+    "order_response": {
+      "n": 60000,
+      "mean": 2.7641227665395174e-05,
+      "sd": 0.02308735327950448,
+      "p5": -0.037800402075814116,
+      "p10": -0.02856304944228325,
+      "p25": -0.01458702215721927,
+      "p50": -4.112733719012769e-08,
+      "p75": 0.01462909106809148,
+      "p90": 0.02866991810843849,
+      "p95": 0.037860228663062524,
+      "min": -0.11767484270243621,
+      "max": 0.12910462334117462
+    },
+    "aov_response": {
+      "n": 60000,
+      "mean": -2.599480227190842e-06,
+      "sd": 0.004417053306523039,
+      "p5": -0.007296918903798643,
+      "p10": -0.005150764451424031,
+      "p25": -0.002279547220743514,
+      "p50": 1.7795120472814685e-09,
+      "p75": 0.0022875439832956966,
+      "p90": 0.005146800869142612,
+      "p95": 0.007257910715360998,
+      "min": -0.030538809740108055,
+      "max": 0.02856795875438583
+    },
+    "finding": "A fee increase reduces order count but can raise AOV via basket consolidation; net GTV effect is small and can be positive."
+  },
+  "secular_gtv_growth_prior": {
+    "n": 60000,
+    "mean": 0.08659867570819534,
+    "sd": 0.022590533534284814,
+    "p5": 0.047895060280131206,
+    "p10": 0.055407823750759824,
+    "p25": 0.07047771819108622,
+    "p50": 0.08744760158116856,
+    "p75": 0.10294261137667146,
+    "p90": 0.11657820768734815,
+    "p95": 0.12354794581109343,
+    "min": 0.0302596068844395,
+    "max": 0.13986185298935985
+  },
+  "implied_annual_gtv_growth": {
+    "n": 60000,
+    "mean": 0.08653381411773735,
+    "sd": 0.029650818562690726,
+    "p5": 0.03755104472414196,
+    "p10": 0.04773677906068184,
+    "p25": 0.06637165743558915,
+    "p50": 0.08700806600264274,
+    "p75": 0.10695668989689414,
+    "p90": 0.1241923413477011,
+    "p95": 0.13446527256950933,
+    "min": -0.0467287611763156,
+    "max": 0.2138246299740948
+  },
+  "event_study": {
+    "series_periods": [
+      "2023-09-30",
+      "2024-03-31",
+      "2024-06-30",
+      "2024-09-30",
+      "2024-12-31",
+      "2025-03-31",
+      "2025-06-30",
+      "2025-09-30",
+      "2025-12-31",
+      "2026-03-31"
+    ],
+    "consecutive_qoq_growth": [
+      0.0037,
+      0.0352,
+      0.0364,
+      0.0159,
+      0.019,
+      0.0274,
+      0.0564,
+      0.0272
+    ],
+    "gaps_excluded": [
+      "2023-09-30->2024-03-31 (183d, skipped)"
+    ],
+    "qoq_mean": 0.0276,
+    "qoq_sd": 0.0158,
+    "finding": "CART disclosed quarterly revenue rises steadily with NO visible discontinuity around its fee changes ($10 min basket, single-service-fee migration) \u2014 consistent with LOW near-term price sensitivity, but the series is confounded by growth/mix and has no clean counterfactual. Orders/AOV/delivered-price are not disclosed quarterly, so this cannot isolate elasticity. Treat as a weak corroborating check only."
+  },
+  "provenance": [
+    {
+      "module": "WS2_elasticity",
+      "key": "prices_from_WS1",
+      "value": {
+        "in_store": 90.0,
+        "P1": 91.9,
+        "CART": 112.6,
+        "DASH": 120.9,
+        "UBER": 113.4
+      },
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "modeled",
+      "source": "computed here",
+      "url": "",
+      "note": "representative mid-basket delivered prices from WS1 premium medians"
+    },
+    {
+      "module": "WS2_elasticity",
+      "key": "own_price_elasticity_prior",
+      "value": [
+        -1.2,
+        -0.35
+      ],
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "benchmark",
+      "source": "grocery/last-mile delivery elasticity literature",
+      "url": "",
+      "note": "propagated as prior"
+    },
+    {
+      "module": "WS2_elasticity",
+      "key": "secular_gtv_growth_prior",
+      "value": [
+        0.03,
+        0.14
+      ],
+      "low": null,
+      "high": null,
+      "unit": "frac/yr",
+      "period": "",
+      "tier": "benchmark",
+      "source": "online-grocery growth estimates",
+      "url": "",
+      "note": ""
+    },
+    {
+      "module": "WS2_elasticity",
+      "key": "cart_internal_elasticity",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "",
+      "period": "",
+      "tier": "unavailable",
+      "source": "needs CART transaction-level data / experiments",
+      "url": "",
+      "note": ""
+    }
+  ]
+}

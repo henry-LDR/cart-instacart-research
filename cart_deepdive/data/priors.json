@@ -1,0 +1,87 @@
+{
+  "as_of": "2026-07-12",
+  "provenance_note": "Model priors refined from provenance-tagged web research (see research_raw.json for the 90 underlying records with sources/URLs). Tiers: disclosed=SEC/press/transcripts; benchmark=third-party estimates & literature; proxy=stand-in; unavailable=needs paid panel. Calibrated component ranges target the disclosed all-in premiums (CART 24% < UBER 25% < DASH 34%).",
+
+  "disclosed": {
+    "_tier": "disclosed",
+    "cart_gtv_history_M": {"2023": 30322, "2024": 33461, "2025": 37224},
+    "cart_gtv_growth": {"2024": 0.10, "2025": 0.11, "note": "GTV growth ACCELERATING 5%->10%->11%"},
+    "cart_transaction_take_fy2025": 0.072,
+    "cart_ad_take_fy2025": 0.029,
+    "cart_ad_rev_history_M": {"2023": 871, "2024": 959, "2025": 1065},
+    "cart_orders_fy2025_M": 338.8, "cart_aov_usd": 110, "cart_aov_q1_2026": 113,
+    "cart_adj_ebitda_fy2025_M": 1087, "cart_adj_ebitda_pct_gtv": 0.029, "cart_adj_ebitda_pct_rev": 0.29,
+    "cart_ad_lt_take_target": [0.04, 0.05],
+    "cart_ads_outgrowing_gtv_q1_2026": {"ads_yoy": 0.16, "gtv_yoy": 0.13, "note": "ads outgrowing GTV = take-rate expansion in progress"},
+    "cart_advertisers": 9000, "cart_carrot_sites": 310,
+    "dash_gov_fy2025_M": 102018, "dash_orders_M": 3172, "dash_adj_ebitda_M": 2779,
+    "dash_grocery_gov": null, "dash_ad_revenue": null,
+    "uber_delivery_gb_fy2025_M": 90864, "uber_delivery_rev_M": 17248, "uber_delivery_adj_ebitda_M": 3572,
+    "uber_delivery_ebitda_pct_gb": 0.039, "uber_grocery_gb": null,
+    "sources": ["Instacart Q4/FY2025 & Q1-2026 press releases", "DoorDash FY2025 10-K/press", "Uber FY2025 10-K"]
+  },
+
+  "cart_anchors": {
+    "_tier": "disclosed (fundamentals) + market (price/shares)",
+    "_note": "Self-contained anchors for the valuation MC (formerly pulled from the parent five-company repo, now inlined so cart_deepdive stands alone). Price/shares are the 2026-07-10 close (stockanalysis.com); net cash & TTM revenue are XBRL-derived.",
+    "price": 48.39, "price_date": "2026-07-10",
+    "market_cap_M": 11373.10, "net_cash_M": 690.0, "shares_M": 235.03,
+    "rev_ttm_M": 3864.0, "val_year": 2027
+  },
+
+  "cost_model": {
+    "_tier": "benchmark (calibrated to disclosed premiums)",
+    "platforms": {
+      "CART":  {"markup": [0.12, 0.15, 0.18], "delivery": [0.0, 3.99, 7.99], "service_pct": [0.05, 0.07, 0.09], "small_fee": 2.0, "small_thr": 35, "free_deliv_thr": 35, "member_pen": 0.45, "avail": 0.95},
+      "DASH":  {"markup": [0.16, 0.20, 0.24], "delivery": [0.0, 3.99, 6.99], "service_pct": [0.08, 0.12, 0.15], "small_fee": 2.0, "small_thr": 12, "free_deliv_thr": 12, "member_pen": 0.35, "avail": 0.85},
+      "UBER":  {"markup": [0.00, 0.06, 0.14], "delivery": [0.49, 4.99, 9.99], "service_pct": [0.12, 0.15, 0.18], "small_fee": 3.0, "small_thr": 15, "free_deliv_thr": 15, "member_pen": 0.30, "avail": 0.80},
+      "WMT1P": {"markup": [0.0, 0.0, 0.02], "delivery": [0.0, 0.0, 6.99], "service_pct": [0.0, 0.0, 0.0], "small_fee": 6.99, "small_thr": 35, "free_deliv_thr": 35, "member_pen": 0.40, "avail": 0.90}
+    },
+    "archetypes": {"small_topup": [15, 40, 0.40, 1.00], "mid": [60, 120, 0.35, 1.00], "weekly_haul": [150, 300, 0.25, 0.97]},
+    "surge_peak_prob": 0.35, "surge_mult": [1.0, 1.10, 1.5], "promo_prob": 0.20, "promo_credit": [0.0, 5.0, 15.0],
+    "_disclosed_premium_anchors": {"CART": 0.24, "UBER": 0.25, "DASH": 0.34, "source": "FinanceBuzz/Wells Fargo/fee-page studies"}
+  },
+
+  "ad_model": {
+    "_tier": "mixed (disclosed levels + benchmark growth)",
+    "ad_rev_2025_M": 1065.0,
+    "gtv_2025_M": 37224.0,
+    "on_platform_take_2025": 0.026,
+    "offplat_growth": {"dist": "triangular", "low": 0.05, "mode": 0.28, "high": 0.45},
+    "on_take_2030": {"dist": "triangular", "low": 0.020, "mode": 0.034, "high": 0.048},
+    "advertisers_2025": 9000.0,
+    "advertiser_net_growth": {"dist": "triangular", "low": 0.04, "mode": 0.10, "high": 0.20},
+    "advertiser_retention": {"dist": "triangular", "low": 0.85, "mode": 0.90, "high": 0.95},
+    "ad_ev_sales": {"dist": "triangular", "low": 2.0, "mode": 6.0, "high": 12.0},
+    "_ad_ev_sales_basis": "Anchored to traded EV/Sales comps: Criteo ~1-2x, Magnite/PubMatic ~2x, DoubleVerify ~6x, DoorDash/Uber ~4-5x (whole-co), The Trade Desk ~15-20x (premium DSP). CART ad is ~100%-incremental-margin and mid-teens-growing but sub-scale (#3, <2% grocery share) and FY2025 ad growth decelerated to +11%. Mode 6x; BEAR floor 2x (hard de-rate if growth stalls / Amazon-Walmart CPC competition) — deliberately set BELOW the market-implied ~3.3x so the bear carries probability mass; bull 12x. This is the dominant valuation uncertainty (~2/3 of variance).",
+    "txn_ev_sales": {"dist": "triangular", "low": 0.6, "mode": 1.5, "high": 3.0},
+    "cost_of_equity": {"dist": "triangular", "low": 0.09, "mode": 0.105, "high": 0.125},
+    "sbc_dilution_annual": {"dist": "triangular", "low": 0.010, "mode": 0.020, "high": 0.035},
+    "_dilution_basis": "CART carries heavy SBC (adj-EBITDA $1,087M vs GAAP NI $447M FY2025); net share count grows via RSU issuance despite buybacks. Modeled 1-3.5%/yr net dilution; {modeled} on {benchmark} SBC level.",
+    "gtv_growth_scenarios": {"decline": -0.03, "flat": 0.0, "base": 0.08, "bull": 0.12},
+    "take_path_scenarios": {"compress": 0.022, "stall": 0.026, "drift": 0.036, "reach": 0.046},
+    "_note": "on_take_2030 mode 3.6% consistent with mgmt LT total-take target 4-5% (incl offplat). Ads +16% vs GTV +13% (Q1-26, disclosed) supports take-rate expansion. GTV-independent offplat share is UNAVAILABLE."
+  },
+
+  "elasticity_model": {
+    "_tier": "benchmark (literature) + proxy",
+    "own_elasticity": {"dist": "triangular", "low": -1.20, "mode": -0.70, "high": -0.35},
+    "_own_elasticity_basis": "Food-at-home own-price ~0.4-0.8 abs (Andreyeva 2010; USDA); online buyers ~0.6x offline sensitivity; last-mile proxy ~0.55. Grocery demand is INELASTIC; delivery premium somewhat more discretionary -> tail to -1.2.",
+    "shares": {"in_store": 0.80, "P1": 0.10, "CART": 0.045, "DASH": 0.03, "UBER": 0.025},
+    "prices": {"in_store": 90.0, "P1": 92.0, "CART": 111.0, "DASH": 121.0, "UBER": 113.0},
+    "secular_gtv_growth": {"dist": "triangular", "low": 0.03, "mode": 0.09, "high": 0.14},
+    "_secular_basis": "CART GTV growth accelerating 5%->10%->11% (disclosed); online-grocery secular growth. Mode 9%.",
+    "aov_response": {"dist": "triangular", "low": 0.0, "mode": 0.10, "high": 0.30},
+    "annual_price_move": {"dist": "normal", "mean": 0.0, "sd": 0.03},
+    "heavy_share": 0.40, "heavy_inelastic_factor": 0.5, "light_elastic_factor": 1.3,
+    "cross_price_delivery_platforms_note": "UNAVAILABLE (needs panel); modeled via logit shares"
+  },
+
+  "overlap_model": {
+    "_tier": "proxy",
+    "income": {"CART": [95, 35], "WMT": [62, 30], "PRIME": [85, 38], "US_HH": [75, 45]},
+    "urbanicity": {"CART": 0.66, "WMT": 0.42, "PRIME": 0.58},
+    "n_dma": 210,
+    "_note": "Income/urbanicity skews are proxies from demographic commentary. True household 1P/3P share-of-wallet overlap is UNAVAILABLE (needs Numerator/Circana/YipitData)."
+  }
+}

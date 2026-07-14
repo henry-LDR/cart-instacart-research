@@ -1,0 +1,9 @@
+# CART growth-lever test. Python 3.11+ (developed on 3.13).
+#   python -m pip install -r requirements.txt
+requests>=2.31
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+statsmodels>=0.14
+linearmodels>=6.0
+matplotlib>=3.8
